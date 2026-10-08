@@ -84,3 +84,18 @@ Walkthroughs for retired HTB machines and custom labs are organized in [`Product
 ## License
 
 This repository is licensed under the [MIT License](LICENSE).
+
+---
+
+## 120-Day Roadmap & Curriculum
+
+| Phase | Days | Domain Focus | Key Deliverables & Milestones |
+| :--- | :--- | :--- | :--- |
+| **Phase 1** | Days 1–40 | **Product & Application Security** | OWASP Top 10, PortSwigger Labs, API Security, Bug Bounty Recon, HTB Walkthroughs |
+| **Phase 2** | Days 41–80 | **Cloud & Infrastructure Security** | AWS/GCP IAM Privesc, Terraform/IaC Auditing, K8s Hardening, Cloud Posture Management |
+| **Phase 3** | Days 81–110 | **AI & LLM Security** | OWASP LLM Top 10, Prompt Injection/Jailbreaks, MCP Tool Scoping, Agentic Guardrails |
+| **Phase 4** | Days 111–120 | **Synthesis & Capstone Projects** | Full-Stack Threat Modeling, End-to-End DevSecOps Pipeline, AI Agent Security Audit |
+
+### Daily Progress Log
+
+- **Day 001 (2026-10-08):** Launch of 120-Days-Of-Security challenge; repository reorganization across Product, Cloud, and AI Security pillars; initial roadmap and architecture definitions.

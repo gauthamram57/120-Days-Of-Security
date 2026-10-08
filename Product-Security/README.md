@@ -2,11 +2,18 @@
 
 Welcome to the **Product & Application Security** pillar of the **120 Days of Security** journey.
 
-This section covers hands-on offensive and defensive application security, vulnerability research, penetration testing methodology, and DevSecOps practices.
+This section covers hands-on offensive and defensive application security, vulnerability research, penetration testing methodology, threat modeling, and DevSecOps practices.
 
 ---
 
 ## Structure & Modules
+
+- **[`API-Security/`](./API-Security/)**
+  - OWASP API Security Top 10 testing guide (BOLA/IDOR, BFLA, Broken Object Property Authorization, mass assignment).
+  - Automated API assessment methodology and tooling (`kiterunner`, Burp Autorize).
+
+- **[`Threat-Modeling/`](./Threat-Modeling/)**
+  - STRIDE threat modeling framework, Data Flow Diagrams (DFDs), and architecture risk reviews.
 
 - **[`Bug-Bounty-Methodology/`](./Bug-Bounty-Methodology/)**
   - Reconnaissance playbooks (subdomain enumeration with `subfinder`, `amass`, `httpx`).

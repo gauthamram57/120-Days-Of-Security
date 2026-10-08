@@ -42,7 +42,7 @@ Documenting my 120-day journey of mastering **Product & Application Security (Ap
 
 ### Daily Progress Log
 
-- **Day 001 (2026-10-08):** Launch of 120-Days-Of-Security challenge; repository reorganization across Product, Cloud, and AI Security pillars; added AWS IAM privesc playbook, Terraform IaC auditing guide, Kubernetes PSS/RBAC guide, OWASP LLM01 Prompt Injection guide, MCP Security architecture guide, Agentic Guardrails guide, OWASP API Security guide, and STRIDE Threat Modeling framework.
+- **Day 001 (2026-10-08):** Launch of 120-Days-Of-Security challenge; repository reorganization across Product, Cloud, and AI Security pillars; initialized Cloud Security and AI Security roadmaps; structured Product Security modules.
 
 ---
 
@@ -79,21 +79,9 @@ Documenting my 120-day journey of mastering **Product & Application Security (Ap
 │       ├── Cross-Site-Scripting-XSS/
 │       └── CSRF/
 ├── Cloud-Security/                 # Cloud Architecture, IAM & Cloud-Native Security
-│   ├── README.md                   # Cloud Security Roadmap & Topics
-│   ├── IAM-Security/               # AWS IAM Privilege Escalation & Auditing
-│   │   └── aws-iam-privesc-playbook.md
-│   ├── IaC-Security/               # Terraform & IaC Security Auditing with Checkov/Trivy/OPA
-│   │   └── terraform-security-best-practices.md
-│   └── Kubernetes-Security/        # K8s RBAC & Pod Security Standards (PSS)
-│       └── k8s-pod-security-rbac.md
+│   └── README.md                   # Cloud Security Roadmap & Topics
 └── AI-Security/                    # GenAI, LLM Top 10, MCP & Agentic Security
-    ├── README.md                   # AI Security Roadmap & Topics
-    ├── OWASP-Top-10-LLM/           # OWASP LLM01: Prompt Injection Deep Dive
-    │   └── llm01-prompt-injection.md
-    ├── MCP-Security/               # Model Context Protocol Security Boundaries
-    │   └── mcp-security-architecture.md
-    └── Agentic-Security/           # Autonomous Agent Security & Guardrails
-        └── agentic-threat-modeling-guardrails.md
+    └── README.md                   # AI Security Roadmap & Topics
 ```
 
 ---

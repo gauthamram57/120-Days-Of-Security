@@ -6,22 +6,26 @@ This section focuses on cloud architecture security, identity and access managem
 
 ---
 
-## Structure & Modules
+## Core Focus Areas & Planned Modules
 
-- **[`IAM-Security/`](./IAM-Security/)**
-  - [AWS IAM Privilege Escalation & Audit Playbook](./IAM-Security/aws-iam-privesc-playbook.md): Exploitation paths (`iam:CreatePolicyVersion`, `iam:PassRole`, `iam:AttachRolePolicy`) and least privilege governance.
+- **Identity & Access Management (IAM)**
+  - Principle of Least Privilege, policy evaluation logic, privilege escalation paths.
+  - Role assumption, service accounts, and credential federation (OIDC / SAML).
 
-- **[`IaC-Security/`](./IaC-Security/)**
-  - [Terraform & IaC Security Auditing](./IaC-Security/terraform-security-best-practices.md): Top misconfigurations, static analysis tooling (Checkov, tfsec, Trivy), and Open Policy Agent (OPA) Rego guardrails.
+- **Cloud Infrastructure & Architecture**
+  - Storage bucket permissions (S3 / GCS / Blob) and public exposure auditing.
+  - Virtual Private Clouds (VPC), security groups, firewall rules, and ingress/egress filtering.
+  - Serverless security (Lambda, Cloud Functions) and API Gateway authorization.
 
-- **[`Kubernetes-Security/`](./Kubernetes-Security/)**
-  - [Kubernetes RBAC & Pod Security Standards (PSS)](./Kubernetes-Security/k8s-pod-security-rbac.md): Hardening ServiceAccounts, preventing privileged pod container breakouts, and implementing Restricted PSS admission policies.
+- **Infrastructure as Code (IaC) & DevSecOps**
+  - Terraform / CloudFormation static analysis and misconfiguration detection.
+  - Pre-commit scanning with Checkov, tfsec, and Trivy.
+  - Policy-as-Code with Open Policy Agent (OPA) and Rego.
 
----
+- **Kubernetes & Container Security**
+  - K8s RBAC, Pod Security Standards (PSS/PSA), Network Policies.
+  - Cluster auditing, kubelet hardening, and container runtime security.
 
-## Core Focus Areas
-
-- **Identity & Access Management (IAM):** Least Privilege, policy evaluation logic, privilege escalation paths.
-- **Cloud Infrastructure & Architecture:** S3/GCS bucket public access blocks, VPC isolation, security groups, and serverless security.
-- **Infrastructure as Code (IaC):** Policy-as-code enforcement in CI/CD pipelines.
-- **Detection & Incident Response:** CloudTrail, GuardDuty, AWS Security Hub, GCP Cloud Audit Logs.
+- **Detection & Incident Response**
+  - CloudTrail, GuardDuty, AWS Security Hub, GCP Cloud Audit Logs.
+  - Forensic analysis of compromised cloud credentials and incident response playbooks.

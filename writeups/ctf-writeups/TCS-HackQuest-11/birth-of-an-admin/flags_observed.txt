@@ -1,0 +1,9 @@
+Birth of an Admin - flags observed (the /secrets page re-mints the flag over time)
+
+11:16 IST   HQ11{843deb2ed12e9458b50e65caedc9817d}   (screenshot 07)
+11:17:48    HQ11{843deb2ed12e95e93ccbc5caedc9817d}
+11:17:59    HQ11{843deb2ed12e9639576845caedc9817d}
+ACCEPTED    HQ11{843deb2ed12e9549054b95caedc9817d}   <-- submitted by the player
+
+The stable parts are the prefix "843deb2ed12e9" and suffix "caedc9817d";
+the middle is minted per rotation. The accepted value is the one in flag.txt.

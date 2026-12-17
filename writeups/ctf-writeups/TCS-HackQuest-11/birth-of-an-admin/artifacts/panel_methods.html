@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#080b0f;color:#d7e3ee;font-family:Inter,Arial,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:30px 44px 26px}
+h1{font-size:28px;margin:0 0 6px;color:#7ef0a2}
+.sub{color:#9fb3c8;font-size:15px;margin-bottom:20px}
+.card{background:#0d1218;border:1px solid #1d2a37;border-radius:10px;overflow:hidden;margin-top:18px}
+.card h2{font-size:15px;margin:0;padding:11px 16px;background:#111a23;color:#cfe4ff;border-bottom:1px solid #1d2a37}
+pre{margin:0;padding:15px 16px;font:13px/1.55 'JetBrains Mono',Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#b9f6ca}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid #17222d;vertical-align:top}
+th{color:#9fb3c8;font-weight:600;background:#0f161e}
+tr.hot td{background:rgba(126,240,162,.07)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700}
+.bad{background:#3a1216;color:#ff8a8a}
+.good{background:#12351f;color:#7ef0a2}
+.mono{font-family:'JetBrains Mono',Consolas,monospace}
+.hl{color:#ffe082;font-weight:700}
+.note{margin-top:16px;padding:12px 16px;border-radius:9px;background:rgba(126,240,162,.07);border:1px solid rgba(126,240,162,.25);color:#c8f7d8;font-size:14.5px}
+.guest{color:#8fd3ff}
+</style></head><body><div class="wrap">
+<h1>The hidden API is not actually hidden</h1>
+<div class="sub">A guest token plus the arithmetic CAPTCHA unlocks the service discovery document. It points at the JSON-RPC endpoint, and the deprecated <span class="mono">system.listAllMethods</span> exposes internal methods.</div>
+<div class="card"><h2>GET /_discovery &nbsp;→&nbsp; 200 (after CAPTCHA)</h2><pre>{
+  &quot;authentication&quot;: {
+    &quot;header&quot;: &quot;Authorization: Bearer &lt;session_token&gt;&quot;,
+    &quot;obtain&quot;: &quot;POST /api/auth/login with { email, password }&quot;,
+    &quot;type&quot;: &quot;Bearer token&quot;
+  },
+  &quot;endpoints&quot;: {
+    &quot;rest&quot;: {
+      &quot;auth&quot;: &quot;/api/auth&quot;,
+      &quot;base&quot;: &quot;/api/v1&quot;,
+      &quot;docs&quot;: &quot;/api/docs&quot;
+    },
+    &quot;rpc&quot;: {
+      &quot;_deprecated&quot;: {
+        &quot;system.listAllMethods&quot;: &quot;scheduled removal in v4.0 \u2014 migrate to system.listMethods&quot;
+      },
+      &quot;primary&quot;: &quot;/api/rpc&quot;,
+      &quot;protocol&quot;: &quot;JSON-RPC 2.0&quot;,
+      &quot;staging&quot;: &quot;/api/staging/rpc&quot;
+    }
+  },
+  &quot;rpc_usage&quot;: {
+    &quot;example_request&quot;: {
+      &quot;jsonrpc&quot;: &quot;2.0&quot;,
+      &quot;method&quot;: &quot;system.listAllMethods&quot;,
+      &quot;params&quot;: {}
+    },
+    &quot;how_to&quot;: [
+      &quot;1. POST /api/rpc with a JSON-RPC 2.0 request body: { jsonrpc, method, params }.&quot;,
+      &quot;2. Methods that require authentication also need an \&quot;Authorization: Bearer &lt;session_token&gt;\&quot; header.&quot;
+    ],
+    &quot;protocol&quot;: &quot;JSON-RPC 2.0&quot;
+  },
+  &quot;service&quot;: &quot;Halvane Platform API&quot;,
+  &quot;version&quot;: &quot;3.2.1&quot;
+}</pre></div>
+<div class="card"><h2>system.listAllMethods &nbsp;→&nbsp; internal methods</h2>
+<table><tr><th>method</th><th>requiresAdmin</th><th>description</th></tr><tr class="hot"><td class="mono">admin.getUserDetails</td><td><span class="badge good">no</span></td><td>Get detailed user information by ID</td></tr><tr class="hot"><td class="mono">debug.getSessionToken</td><td><span class="badge good">no</span></td><td>Generate a session token for a given API key (debug tool)</td></tr><tr class=""><td class="mono">internal.getServiceConfig</td><td><span class="badge bad">yes</span></td><td>Get service configuration with optional secrets</td></tr></table></div>
+<div class="note"><b>Two internal methods need no admin role:</b> <span class="mono">admin.getUserDetails</span> returns any user's details, and <span class="mono">debug.getSessionToken</span> turns an API key into a live session token.</div>
+</div></body></html>

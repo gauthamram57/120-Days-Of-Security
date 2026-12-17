@@ -1,0 +1,15 @@
+HTTP/1.1 302 FOUND
+Date: Sat, 05 Dec 2026 08:01:56 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 189
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Location: /
+Vary: Cookie
+Set-Cookie: session=.eJw9zd0KgkAQBeBXGebaxCyt9q5CTIgK8SZCZNumlJY1drQfondvIejqcODjnDdWZy25JkZxeCN0LpB7pYgZPVy21pLqQBp-kPWhqAmcv0AtGY5EBnqjW3Wlk4_lp_RQ1VJrMhequNV3OqHobE8e_lpFz1tjXygwDMJ4MAwHQVQEUzEKxGjmj4fTMIrwj92w7JrWOL7Is3RVQJone5ivd9kmgXSbp4nDPZOtGnc0iyefL_QyQf8.axPE9A.cwxaiVxzwjNd9COyGiHvWDQ-Pz8; HttpOnly; Path=/; SameSite=Lax
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/">/</a>. If not, click the link.

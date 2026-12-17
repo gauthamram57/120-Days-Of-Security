@@ -1,0 +1,15 @@
+HEADER:
+{
+  "alg": "none",
+  "typ": "JWT"
+}
+
+PAYLOAD:
+{
+  "username": "cyberpunk",
+  "role": "admin",
+  "iat": 1796451623,
+  "exp": 1796538023
+}
+
+SIGNATURE: (empty)

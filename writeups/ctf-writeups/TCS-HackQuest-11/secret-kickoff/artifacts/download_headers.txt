@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 08:01:05 GMT
+Content-Type: application/mbox
+Content-Length: 1531
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Content-Disposition: attachment; filename=secret-kickoff.mbox
+Cache-Control: no-cache, max-age=0
+Expires: Sat, 05 Dec 2026 08:01:05 GMT
+Accept-Ranges: bytes
+Vary: Cookie
+

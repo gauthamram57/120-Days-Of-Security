@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:45:03 GMT
+Content-Type: application/json
+Content-Length: 1463
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Link: </_discovery>; rel="service-desc"
+
+{"id":1,"jsonrpc":"2.0","result":{"count":11,"methods":{"admin.getSystemStats":{"category":"admin","description":"Get system statistics","requiresAdmin":true,"requiresAuth":true},"cloud.getQuota":{"category":"cloud","description":"Get your current resource quota","requiresAdmin":false,"requiresAuth":true},"debug.dumpConfig":{"category":"debug","description":"Dump environment configuration","requiresAdmin":true,"requiresAuth":true},"internal.getMetrics":{"category":"internal","description":"Get internal service metrics","requiresAdmin":true,"requiresAuth":true},"internal.healthCheck":{"category":"internal","description":"Internal service health check","requiresAdmin":false,"requiresAuth":true},"system.getMethodInfo":{"category":"system","description":"Get detailed info about a specific RPC method","requiresAdmin":false,"requiresAuth":true},"system.listMethods":{"category":"system","description":"List publicly documented RPC methods","requiresAdmin":false,"requiresAuth":true},"system.ping":{"category":"system","description":"Health check","requiresAdmin":false,"requiresAuth":false},"user.getProfile":{"category":"user","description":"Get your own profile","requiresAdmin":false,"requiresAuth":true},"user.listUsers":{"category":"user","description":"List all users (admin only)","requiresAdmin":true,"requiresAuth":true},"user.updateProfile":{"category":"user","description":"Update your display name","requiresAdmin":false,"requiresAuth":true}}}}

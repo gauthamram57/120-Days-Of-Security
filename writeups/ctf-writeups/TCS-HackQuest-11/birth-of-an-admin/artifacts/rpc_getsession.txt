@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:45:24 GMT
+Content-Type: application/json
+Content-Length: 96
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Link: </_discovery>; rel="service-desc"
+
+{"error":{"code":-32602,"message":"Missing required parameter: apiKey"},"id":3,"jsonrpc":"2.0"}

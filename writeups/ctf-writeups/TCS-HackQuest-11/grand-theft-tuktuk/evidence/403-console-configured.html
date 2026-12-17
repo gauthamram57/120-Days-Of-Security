@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>403 Forbidden</title>
+<style>
+  :root{--pink:#ff4d8d;--orange:#ff9d3b;--purple:#5b2a86;--night:#0a0620;--teal:#22d3c5;
+    --vice:linear-gradient(180deg,#ffb347 0%,#ff5e8a 45%,#9b3fb5 80%,#3a1a6e 100%)}
+  *{box-sizing:border-box}
+  html,body{height:auto;min-height:100%}
+  body{margin:0;min-height:100vh;position:relative;overflow-x:hidden;overflow-y:auto;color:#fff;text-align:center;
+    background-color:var(--night);
+    background-image:linear-gradient(rgba(0,0,0,.2),rgba(0,0,0,.2)),url('/images/Grand-Theft-TukTuk.jpg'),var(--vice);
+    background-position:center,center top,center;background-size:cover,cover,cover;background-repeat:no-repeat;
+    font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
+  body:before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,rgba(10,6,32,.15) 0%,rgba(91,42,134,.25) 50%,rgba(10,6,32,.85) 100%)}
+  nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;
+    padding:1rem clamp(1rem,4vw,2rem);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700}
+  nav img{height:clamp(60px,12vw,100px);width:auto;display:block}
+  main{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;
+    padding:1rem clamp(1.25rem,6vw,4rem);width:100%;max-width:100%}
+  .logo{font-family:Impact,'Arial Black',sans-serif;font-style:italic;font-weight:900;
+    font-size:clamp(6rem,26vw,17rem);line-height:.95;margin:0;max-width:100%;overflow-wrap:anywhere;
+    background:linear-gradient(180deg,#ffd36b 0%,#ff9d3b 30%,#ff4d8d 70%,#b13fd0 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 6px 0 rgba(10,6,32,.6)) drop-shadow(0 0 28px rgba(255,77,141,.6))}
+  .logo.small{font-size:clamp(2.2rem,10vw,5.5rem);letter-spacing:.15em;padding:.1em .15em;margin:clamp(.5rem,3vw,2rem) 0}
+  h2{margin:.4rem 0 0;font-size:clamp(1rem,3vw,1.7rem);letter-spacing:.5em;font-weight:800;text-transform:uppercase;color:var(--teal);
+    text-shadow:0 2px 12px rgba(0,0,0,.6)}
+  .wasted{margin:1.6rem 0 0;width:auto;max-width:100%;background:rgba(10,6,32,.08);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);
+    border-top:1px solid rgba(255,255,255,.25);border-bottom:1px solid rgba(255,255,255,.25);padding:.5rem clamp(.75rem,3vw,2rem)}
+  .wasted span{font-family:Impact,'Arial Black',sans-serif;font-size:clamp(2.2rem,10vw,5.5rem);letter-spacing:.15em;
+    text-transform:uppercase;color:var(--pink);text-shadow:3px 3px 0 #000,0 0 22px rgba(255,77,141,.7)}
+  .wasted span.flag{font-size:clamp(1.2rem,4.5vw,3rem);letter-spacing:.08em;word-break:break-all;text-transform:none}
+  .cta{margin-top:1.6rem;display:inline-block;padding:.8rem 2rem;border-radius:999px;font-weight:800;letter-spacing:.15em;
+    text-transform:uppercase;font-size:.85rem;color:#fff;background:linear-gradient(90deg,var(--orange),var(--pink));
+    box-shadow:0 6px 24px rgba(255,77,141,.45)}
+  footer{position:relative;z-index:2;padding:1rem;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;opacity:.8}
+  footer.status{opacity:1;font-family:Impact,'Arial Black',sans-serif;font-size:clamp(1rem,3.5vw,1.6rem);letter-spacing:.3em;
+    padding:1.2rem 1rem 1.6rem;--c:var(--teal)}
+  footer.status.location{--c:var(--orange)}
+  footer.status.play{--c:var(--pink)}
+  footer.status .txt{display:inline-block;color:var(--c);text-shadow:2px 2px 0 #000,0 0 18px var(--c)}
+  footer.status .ch{display:inline-block;white-space:pre}
+  @media (prefers-reduced-motion:no-preference){
+    footer.status .ch{opacity:0;transform:translateY(.6em) scale(.6);
+      animation:pop .45s cubic-bezier(.2,1.6,.4,1) forwards;animation-delay:calc(var(--i) * 60ms)}
+    footer.status .txt{animation:pulse 1.6s ease-in-out 1.4s infinite alternate}
+    footer.status.play .txt{animation:pulse 1.6s ease-in-out 1.4s infinite alternate,shake .5s ease-in-out 1.2s 2}
+    @keyframes pop{to{opacity:1;transform:none}}
+    @keyframes pulse{to{text-shadow:2px 2px 0 #000,0 0 34px var(--c),0 0 60px var(--c);transform:scale(1.06)}}
+    @keyframes shake{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}}
+  @media (prefers-reduced-motion:no-preference){.logo{animation:glow 3s ease-in-out infinite alternate}
+    @keyframes glow{to{filter:drop-shadow(0 6px 0 rgba(10,6,32,.6)) drop-shadow(0 0 45px rgba(255,157,59,.8))}}}
+</style>
+</head>
+<body>
+  <nav><img src="/images/HQ-Emblem-8000x4500.png" alt="HackQuest"><span>Coming Dec 5, 2026</span></nav>
+  <main>
+
+    <h1 class="logo">403</h1>
+    <h2>Forbidden</h2>
+    <div class="wasted"><span>Wasted</span></div>
+    <span class="cta">Access Denied</span>
+
+  </main>
+
+
+  <footer class="status console"><span class="txt"><span class="ch" style="--i:0">C</span><span class="ch" style="--i:1">o</span><span class="ch" style="--i:2">n</span><span class="ch" style="--i:3">s</span><span class="ch" style="--i:4">o</span><span class="ch" style="--i:5">l</span><span class="ch" style="--i:6">e</span><span class="ch" style="--i:7"> </span><span class="ch" style="--i:8">C</span><span class="ch" style="--i:9">o</span><span class="ch" style="--i:10">n</span><span class="ch" style="--i:11">f</span><span class="ch" style="--i:12">i</span><span class="ch" style="--i:13">g</span><span class="ch" style="--i:14">u</span><span class="ch" style="--i:15">r</span><span class="ch" style="--i:16">e</span><span class="ch" style="--i:17">d</span></span></footer>
+
+</body>
+</html>

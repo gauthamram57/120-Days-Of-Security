@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Secret Kickoff custom cryptography challenge"
+    >
+
+    <title>
+        
+Secret Kickoff
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+
+        <a
+            class="site-name"
+            href="/"
+        >
+            Secret Kickoff
+        </a>
+
+        
+            <nav
+                class="navigation"
+                aria-label="Main navigation"
+            >
+                <a href="/">
+                    Home
+                </a>
+
+                <a href="/logout">
+                    Logout
+                </a>
+            </nav>
+        
+
+    </div>
+</header>
+
+<main class="page-container">
+
+    
+        
+            <div
+                class="flash-container"
+                aria-live="polite"
+                aria-atomic="true"
+            >
+                
+                    <div class="flash flash-success">
+
+                        <span>Login successful. Your artifact is ready.</span>
+
+                        <button
+                            type="button"
+                            aria-label="Close notification"
+                            onclick="this.parentElement.remove()"
+                        >
+                            &times;
+                        </button>
+
+                    </div>
+                
+            </div>
+        
+    
+
+    
+
+<section class="challenge-description">
+
+    <p class="section-label">
+        Cryptography Challenge
+    </p>
+
+    <h1>Secret Kickoff</h1>
+
+    <p>
+        Aarav and Vivaan wanted to keep the location of their football matches hidden from
+        their parents.
+    </p>
+
+    <p>
+        They created a custom cipher during class and
+        started using it in their emails.
+    </p>
+
+    <p>
+        A mailbox export containing their conversation
+        has been recovered. Determine the meeting location.
+    </p>
+
+</section>
+
+
+
+<section class="challenge-grid">
+
+    <article class="panel">
+
+        <p class="panel-number">
+            01
+        </p>
+
+        <h2>
+            Download Artifact
+        </h2>
+
+        <p class="panel-description">
+            The mailbox artifact generated for your account
+            contains the encrypted communication.
+        </p>
+
+        <div class="artifact-details">
+
+            <div class="file-icon">
+                MBOX
+            </div>
+
+            <div>
+                <strong>
+                    secret-kickoff.mbox
+                </strong>
+
+                <span>
+                    Mailbox export
+                </span>
+            </div>
+
+        </div>
+
+        <div id="challenge-expiry" data-expiry-epoch="1796459100" style="margin-bottom:18px;padding:14px;border:1px solid var(--border, #d1d5db);border-radius:var(--radius, 8px);">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+                <span>Challenge file expires in 30 minutes</span>
+                <strong id="challenge-countdown" role="timer" style="font-variant-numeric:tabular-nums;font-size:20px;">--:--</strong>
+            </div>
+            <p id="challenge-expired-message" role="status" hidden>Current challenge file expired, download a new one.</p>
+        </div>
+
+        <a id="download-artifact-link"
+            href="/download"
+            class="button button-secondary"
+        >
+            Download Artifact
+        </a>
+
+    </article>
+
+    <article class="panel">
+
+        <p class="panel-number">
+            02
+        </p>
+
+        <h2>
+            Submit Answer
+        </h2>
+
+        <p class="panel-description">
+            Enter the recovered location. Spaces are optional.
+        </p>
+
+        <form
+            action="/submit"
+            method="POST"
+            class="form"
+        >
+
+            <div class="answer-fields">
+
+                <div class="form-group">
+
+                    <label for="location">
+                        Location
+                    </label>
+
+                    <input
+                        id="location"
+                        name="location"
+                        type="text"
+                        placeholder="The Great Grand Palace"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+            <button
+                type="submit"
+                class="button button-primary button-full"
+            >
+                Verify Answer
+            </button>
+
+        </form>
+
+    </article>
+
+</section>
+
+
+
+
+
+    
+        <section class="submission-example">
+
+          <h2>Submission Notes</p>
+
+          <p>
+            Location must be submitted using
+            <strong>alphabetic characters</strong>.
+          </p>
+
+          <p>
+	    The decrypted text may not contain spaces.
+	    You can submit the recovered location with or without spaces.
+	    For example, both <code>THEGREATGRANDPALACE</code>
+	    and <code>THE GREAT GRAND PALACE</code> are accepted.
+	</p>
+
+        </section>
+    
+
+</main>
+
+<footer class="site-footer">
+    Secret Kickoff · Custom Cryptography Challenge
+</footer>
+
+
+
+<script>
+(function () {
+    const link = document.getElementById('download-artifact-link');
+    const timer = document.getElementById('challenge-countdown');
+    const message = document.getElementById('challenge-expired-message');
+    const container = document.getElementById('challenge-expiry');
+    const form = document.querySelector('form[action="/submit"]');
+    if (!link || !container) return;
+    const expiry = Number(container.dataset.expiryEpoch) * 1000;
+    let interval;
+    function tick() {
+        const seconds = Number.isFinite(expiry) && expiry > 0 ? Math.max(0, Math.ceil((expiry - Date.now()) / 1000)) : 0;
+        if (!seconds) {
+            timer.textContent = 'Expired';
+            message.hidden = false;
+            if (form) form.querySelectorAll('input, button[type="submit"]').forEach(el => el.disabled = true);
+            clearInterval(interval);
+        } else {
+            timer.textContent = String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
+        }
+    }
+    link.addEventListener('click', async function (event) {
+        event.preventDefault();
+        if (link.dataset.downloading === 'true') return;
+        link.dataset.downloading = 'true';
+        link.setAttribute('aria-disabled', 'true');
+        try {
+            const response = await fetch(link.href, {credentials: 'same-origin', cache: 'no-store'});
+            if (!response.ok || !response.headers.get('content-type')?.includes('application/mbox')) throw new Error('Download failed');
+            const blob = await response.blob();
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'secret-kickoff.mbox';
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 10000);
+            window.location.reload();
+        } catch (error) {
+            link.dataset.downloading = 'false';
+            link.removeAttribute('aria-disabled');
+            message.textContent = 'Download failed. Please try again.';
+            message.hidden = false;
+        }
+    });
+    tick();
+    interval = setInterval(tick, 1000);
+})();
+</script>
+
+
+
+
+
+
+
+</body>
+</html>

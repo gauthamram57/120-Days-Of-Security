@@ -1,0 +1,77 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 07:55:28 GMT
+Content-Type: application/mbox
+Content-Length: 1567
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Content-Disposition: attachment; filename=secret-kickoff.mbox
+Cache-Control: no-cache, max-age=0
+Expires: Sat, 05 Dec 2026 07:55:28 GMT
+Accept-Ranges: bytes
+Vary: Cookie
+
+From aarav@football.local Tue Oct 13 08:10:00 2026
+From: aarav@football.local
+To: vivaan@football.local
+Subject: Last mail
+Date: Tue, 13 Oct 2026 08:10:00 +0000
+Message-ID: <kickoff-bafaf9fe6275-1@football.local>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hey,
+
+My parents almost saw our last mail.
+
+Let's use the custom cipher we developed on the last bench during today's cla=
+ss.
+
+-Aarav
+
+
+From vivaan@football.local Tue Oct 13 08:14:00 2026
+From: vivaan@football.local
+To: aarav@football.local
+Subject: Re: Last mail
+Date: Tue, 13 Oct 2026 08:14:00 +0000
+Message-ID: <kickoff-bafaf9fe6275-2@football.local>
+In-Reply-To: <kickoff-bafaf9fe6275-1@football.local>
+References: <kickoff-bafaf9fe6275-1@football.local>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Good idea.
+
+Where should we meet for football today?
+
+Send it using our cipher.
+
+-Vivaan
+
+
+From aarav@football.local Tue Oct 13 08:19:00 2026
+From: aarav@football.local
+To: vivaan@football.local
+Subject: Re: Last mail
+Date: Tue, 13 Oct 2026 08:19:00 +0000
+Message-ID: <kickoff-bafaf9fe6275-3@football.local>
+In-Reply-To: <kickoff-bafaf9fe6275-2@football.local>
+References: <kickoff-bafaf9fe6275-2@football.local>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Here you go:
+
+0.577 0.231 1.000 0.192 0.154 0.462 0.346 0.038
+0.077 0.423 0.731 0.462 0.346 1.000 0.923 0.423
+0.231 1.000 0.500 0.077 0.423 0.231 0.423 0.615
+0.692 0.346 0.923
+
++C
+
+-Aarav
+
+

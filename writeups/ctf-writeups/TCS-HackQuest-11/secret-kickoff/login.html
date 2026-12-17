@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Secret Kickoff custom cryptography challenge"
+    >
+
+    <title>
+        
+Login | Secret Kickoff
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+
+        <a
+            class="site-name"
+            href="/login"
+        >
+            Secret Kickoff
+        </a>
+
+        
+
+    </div>
+</header>
+
+<main class="page-container">
+
+    
+        
+    
+
+    
+
+<div class="auth-wrapper">
+
+    <section
+        class="auth-card"
+        aria-labelledby="login-heading"
+    >
+
+        <div class="auth-heading">
+
+            <p class="section-label">
+                Player Access
+            </p>
+
+            <h1 id="login-heading">
+                Login
+            </h1>
+
+            <p class="auth-description">
+                Sign in to access your challenge.
+            </p>
+
+        </div>
+
+
+        <form
+            method="POST"
+            action="/login"
+            class="form"
+        >
+
+            <!-- =========================================
+                 USERNAME
+                 ========================================= -->
+
+            <div class="form-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    id="username"
+                    name="username"
+                    type="text"
+                    value=""
+                    placeholder="Enter your username"
+                    autocomplete="username"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    maxlength="40"
+                    required
+                    autofocus
+                >
+
+            </div>
+
+
+            <!-- =========================================
+                 PASSWORD
+                 ========================================= -->
+
+            <div class="form-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <div class="password-input-wrapper">
+
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        minlength="8"
+                        required
+                    >
+
+                    <button
+                        class="password-toggle"
+                        type="button"
+                        data-password-toggle="password"
+                        aria-label="Show password"
+                        aria-pressed="false"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="button button-primary button-full"
+            >
+                Login
+            </button>
+
+        </form>
+
+
+        <p class="auth-switch">
+
+            Do not have an account?
+
+            <a href="/register">
+                Register
+            </a>
+
+        </p>
+
+    </section>
+
+</div>
+
+
+
+    
+
+</main>
+
+<footer class="site-footer">
+    Secret Kickoff · Custom Cryptography Challenge
+</footer>
+
+
+
+<script>
+(function () {
+
+    "use strict";
+
+    const toggleButton =
+        document.querySelector(
+            "[data-password-toggle='password']"
+        );
+
+    const passwordInput =
+        document.getElementById(
+            "password"
+        );
+
+    if (
+        !toggleButton
+        || !passwordInput
+    ) {
+        return;
+    }
+
+
+    toggleButton.addEventListener(
+        "click",
+        function () {
+
+            const passwordIsHidden =
+                passwordInput.type ===
+                "password";
+
+            passwordInput.type =
+                passwordIsHidden
+                    ? "text"
+                    : "password";
+
+            toggleButton.textContent =
+                passwordIsHidden
+                    ? "Hide"
+                    : "Show";
+
+            toggleButton.setAttribute(
+                "aria-label",
+                passwordIsHidden
+                    ? "Hide password"
+                    : "Show password"
+            );
+
+            toggleButton.setAttribute(
+                "aria-pressed",
+                passwordIsHidden
+                    ? "true"
+                    : "false"
+            );
+
+            passwordInput.focus();
+
+        }
+    );
+
+})();
+</script>
+
+
+
+</body>
+</html>

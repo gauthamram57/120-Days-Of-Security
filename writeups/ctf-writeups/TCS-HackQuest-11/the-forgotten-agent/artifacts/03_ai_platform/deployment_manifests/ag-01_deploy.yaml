@@ -1,0 +1,25 @@
+# Agent Deployment Manifest
+# Auto-generated from agent registry v2.1
+
+agent_id: AG-01
+name: code-review-assistant
+version: 2.4.1
+model: MODEL-02
+gateway: ai-gw.corp.internal
+gateway_url: https://ai-gw.corp.internal/api/v2
+execution_identity: svc-ag01-dedicated
+tools:
+- code_search
+- lint_check
+- file_read
+- diff_review
+trust_boundary_allowlist:
+- TB-1
+secrets_access: []
+replicas: 3
+resources:
+  cpu: 500m
+  memory: 512Mi
+health_check: /health
+last_deployed: '2024-02-15T10:30:00Z'
+deployed_by: ci-pipeline

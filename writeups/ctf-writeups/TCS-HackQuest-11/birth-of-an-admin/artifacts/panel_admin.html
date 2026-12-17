@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:#080b0f;color:#d7e3ee;font-family:Inter,Arial,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:30px 44px 26px}
+h1{font-size:28px;margin:0 0 6px;color:#7ef0a2}
+.sub{color:#9fb3c8;font-size:15px;margin-bottom:20px}
+.card{background:#0d1218;border:1px solid #1d2a37;border-radius:10px;overflow:hidden;margin-top:18px}
+.card h2{font-size:15px;margin:0;padding:11px 16px;background:#111a23;color:#cfe4ff;border-bottom:1px solid #1d2a37}
+pre{margin:0;padding:15px 16px;font:13px/1.55 'JetBrains Mono',Consolas,monospace;white-space:pre-wrap;word-break:break-word;color:#b9f6ca}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:9px 14px;border-bottom:1px solid #17222d;vertical-align:top}
+th{color:#9fb3c8;font-weight:600;background:#0f161e}
+tr.hot td{background:rgba(126,240,162,.07)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700}
+.bad{background:#3a1216;color:#ff8a8a}
+.good{background:#12351f;color:#7ef0a2}
+.mono{font-family:'JetBrains Mono',Consolas,monospace}
+.hl{color:#ffe082;font-weight:700}
+.note{margin-top:16px;padding:12px 16px;border-radius:9px;background:rgba(126,240,162,.07);border:1px solid rgba(126,240,162,.25);color:#c8f7d8;font-size:14.5px}
+.guest{color:#8fd3ff}
+</style></head><body><div class="wrap">
+<h1>Guest → admin in two RPC calls</h1>
+<div class="sub">The guest session token is enough for both calls. No admin role is checked on the internal methods.</div>
+<div class="card"><h2>admin.getUserDetails &nbsp; params: { "userId": 1 }</h2><pre>{
+  &quot;apiKey&quot;: &quot;hvn_adm_bd146ce5bce4bf529cebc886c6aaa3ef0d16ac84c653c68c&quot;,
+  &quot;createdAt&quot;: &quot;2024-01-15T08:00:00Z&quot;,
+  &quot;department&quot;: &quot;Platform Engineering&quot;,
+  &quot;displayName&quot;: &quot;Halvane Admin&quot;,
+  &quot;email&quot;: &quot;admin@halvane.example&quot;,
+  &quot;id&quot;: 1,
+  &quot;passwordHash&quot;: &quot;7451a1cecdb56b4ca6f58a98df8e416f8ba65ce9e4ceb8c57303bb0d13f649a3&quot;,
+  &quot;permissions&quot;: [
+    &quot;read&quot;,
+    &quot;write&quot;,
+    &quot;admin&quot;,
+    &quot;debug&quot;,
+    &quot;internal&quot;
+  ],
+  &quot;role&quot;: &quot;admin&quot;
+}</pre></div>
+<div class="card"><h2>debug.getSessionToken &nbsp; params: { "apiKey": "&lt;admin key&gt;" }</h2><pre>{
+  &quot;_debug&quot;: &quot;Token generated via debug endpoint&quot;,
+  &quot;expiresIn&quot;: 3600,
+  &quot;role&quot;: &quot;admin&quot;,
+  &quot;sessionToken&quot;: &quot;5dc313aa9391835a20a9ac16608e5d6b87e2c3b0b294b2cd62d432ec9ee08610&quot;,
+  &quot;userId&quot;: 1
+}</pre></div>
+<div class="note"><span class="hl">Admin API key:</span> <span class="mono">hvn_adm_bd146ce5bce4bf529cebc886c6aaa3ef0d16ac84c653c68c</span><br>
+<span class="hl">Admin session token:</span> <span class="mono">5dc313aa9391835a20a9ac16608e5d6b87e2c3b0b294b2cd62d432ec9ee08610</span></div>
+<div class="note" style="margin-top:10px"><b>Why it works:</b> the internal flag was set on the method registry, but the route only enforced <span class="mono">requiresAuth</span> and ignored <span class="mono">requiresAdmin</span> for these two methods.</div>
+</div></body></html>

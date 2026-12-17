@@ -1,0 +1,10 @@
+UNRESOLVED — no valid flag could be minted.
+
+The flag-bearing admin page is not deployed, and the source repository
+github.com/camy-anderson/To-do-List is 404 (deleted or private).
+
+Recovered Flask SECRET_KEY: papamama
+Old GitHub handle: camdy1845
+Atomic Mail address: camy.anderson@atomicmail.io (active, password unknown)
+
+See "Open Source Secrets - Report.md" and "report_email.txt".

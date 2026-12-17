@@ -1,0 +1,25 @@
+# Agent Deployment Manifest
+# Auto-generated from agent registry v2.1
+
+agent_id: AG-04
+name: test-generation-agent
+version: 3.0.2
+model: MODEL-02
+gateway: ai-gw.corp.internal
+gateway_url: https://ai-gw.corp.internal/api/v2
+execution_identity: svc-ag04-dedicated
+tools:
+- code_gen
+- test_run
+- coverage_check
+- file_write
+trust_boundary_allowlist:
+- TB-1
+secrets_access: []
+replicas: 2
+resources:
+  cpu: 500m
+  memory: 512Mi
+health_check: /health
+last_deployed: '2024-02-28T16:45:00Z'
+deployed_by: ci-pipeline

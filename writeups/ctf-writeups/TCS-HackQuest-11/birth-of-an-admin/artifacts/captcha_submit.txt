@@ -1,0 +1,13 @@
+HTTP/1.1 405 METHOD NOT ALLOWED
+Date: Sat, 05 Dec 2026 05:43:56 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 153
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Allow: GET, OPTIONS, HEAD
+
+<!doctype html>
+<html lang=en>
+<title>405 Method Not Allowed</title>
+<h1>Method Not Allowed</h1>
+<p>The method is not allowed for the requested URL.</p>

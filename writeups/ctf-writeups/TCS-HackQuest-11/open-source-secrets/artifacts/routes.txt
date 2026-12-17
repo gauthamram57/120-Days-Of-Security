@@ -1,0 +1,33 @@
+GET /                             200  1697 bytes (landing page)
+GET /static/js/app.js             200  1698 bytes
+GET /static/css/style.css         200 14165 bytes
+GET /static/img/background.jpg    200 1001701 bytes
+GET /admin                        404
+GET /admin/                       404
+GET /admin/secrets                404
+GET /admin/dashboard              404
+GET /admin/panel                  404
+GET /admin/users                  404
+GET /admin/tasks                  404
+GET /admin/info                   404
+GET /admin/actions                404
+GET /secrets                      404
+GET /secret                       404
+GET /dashboard                    404
+GET /tasks                        404
+GET /task                         404
+GET /flag                         404
+GET /flag.txt                     404
+GET /login                        404 (GET and POST)
+GET /register                     404
+GET /api                          404
+GET /api/flag                     404
+GET /api/secrets                  404
+GET /.git/HEAD                    404
+GET /static/../app.py             404
+GET /static/../.env               404
+GET /static/todo.db               404
+GET /static/admin.html            404
+OPTIONS /admin                    404
+OPTIONS /admin/secrets            404
+OPTIONS /dashboard                404

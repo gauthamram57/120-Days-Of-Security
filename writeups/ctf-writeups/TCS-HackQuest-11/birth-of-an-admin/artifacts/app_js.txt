@@ -1,0 +1,48 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:43:00 GMT
+Content-Type: application/javascript; charset=utf-8
+Content-Length: 1227
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Content-Disposition: inline; filename=app.js
+Last-Modified: Sun, 29 Nov 2026 18:22:52 GMT
+Cache-Control: no-store
+
+/*
+ * Birth of an Admin — gamified CTF client
+ * The / page is the login screen. Logging in redirects to /secrets, which
+ * server-renders the flag if you hold an admin session, otherwise a locked
+ * "Become an admin to view the secret." message.
+ */
+(function () {
+  'use strict';
+
+  const GUEST = { email: 'ctfplayer@hq.com', password: 'welcome123' };
+
+  async function guestLogin() {
+    const errorEl = document.getElementById('login-error');
+    errorEl.style.display = 'none';
+    try {
+      const res = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(GUEST)
+      });
+      const data = await res.json();
+      if (data.success) {
+        localStorage.setItem('hvn_token', data.token);
+        window.location.href = '/secrets';
+      } else {
+        errorEl.textContent = data.message || 'Login failed';
+        errorEl.style.display = 'block';
+      }
+    } catch (e) {
+      errorEl.textContent = 'Network error';
+      errorEl.style.display = 'block';
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('guest-login-btn').addEventListener('click', guestLogin);
+  });
+})();

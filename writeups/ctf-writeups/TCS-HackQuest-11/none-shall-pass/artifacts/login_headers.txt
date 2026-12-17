@@ -1,0 +1,9 @@
+HTTP/1.1 302 FOUND
+Date: Sat, 05 Dec 2026 05:31:37 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 207
+Connection: keep-alive
+Server: gunicorn
+Location: /dashboard
+Set-Cookie: token=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiZ3Vlc3QiLCJpZCI6MTY2Niwicm9sZSI6Imd1ZXN0IiwiZXhwIjoxNzk2NDUwNDk3fQ.WBq1GPGwarlaYFGyLt0ML4rhFowSPwFMQOIcdqq6V8Yld9zr6n0Byu22ENwmZK57zCN6Z0nbP8Dkl7tJQptFqL7_8kctqLNE38U-YZ3LCHeM0kA6jhKW0WgWxNesQd676IMk2lZyy1LBR_gpeUZ71tP0c1x-GJuOMvefMh2Xd4VGxzrRaKt78uu2LapxZfcEQdUcg-ogZuvuJRb3rXfZ3AhIp8aRT8AB0uVPI44ewbVWXHHHELx153Xg5o5VPfom3IzGQd7aUXMhtihH7fq2lDpNzEC8gjzeagAFLoX9DN5R5eP9Gyup6e6qOZ5ytir7KORC8qMRph-nR7ppTdxElg; HttpOnly; Path=/
+

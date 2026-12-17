@@ -1,0 +1,962 @@
+[
+  {
+    "timestamp": "2024-03-15T07:15:00.340464Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T07:32:00.736989Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T07:43:00.766288Z",
+    "browser": "Chrome",
+    "url": "https://github.com/corp-internal/ai-platform",
+    "title": "ai-platform",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T07:47:00.058639Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T08:02:00.975433Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T08:04:00.815182Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T08:15:00.043182Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T08:35:00.342707Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T08:44:00.052973Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T09:04:00.094458Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 2,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T09:15:00.413477Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T09:27:00.498969Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T09:30:00.418582Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T09:44:00.455596Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T10:01:00.207731Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T10:21:00.588426Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T10:39:00.254085Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 1,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T10:54:00.717999Z",
+    "browser": "Chrome",
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "title": "pods",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T10:59:00.433672Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T11:12:00.336318Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T11:14:00.319625Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 2,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T11:30:00.152901Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T11:39:00.718651Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T11:43:00.775507Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T11:49:00.014400Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T11:54:00.471923Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T12:06:00.775959Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T12:14:00.548684Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T12:31:00.765380Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 2,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T12:33:00.611324Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T12:43:00.063029Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T12:53:00.487546Z",
+    "browser": "Chrome",
+    "url": "https://github.com/corp-internal/ai-platform",
+    "title": "ai-platform",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T13:07:00.284489Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T13:09:00.909545Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T13:23:00.744162Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 1,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T13:40:00.557381Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T13:48:00.480233Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T13:50:00.259409Z",
+    "browser": "Chrome",
+    "url": "https://github.com/corp-internal/ai-platform",
+    "title": "ai-platform",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T14:02:00.412509Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T14:15:00.369007Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T14:26:00.525600Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T14:36:00.933654Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 1,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T14:46:00.159077Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T14:52:00.765344Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T15:01:00.252036Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T15:16:00.953926Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T15:32:00.138173Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 2,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T15:38:00.567650Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T15:49:00.739389Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T16:04:00.152203Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T16:16:00.584413Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T16:21:00.333025Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 2,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T16:23:00.334168Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T16:34:00.781828Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T16:42:00.137935Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T16:52:00.594587Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:01:00.720767Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 1,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T17:05:00.817707Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:23:00.491534Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:37:00.496864Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:45:00.033795Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:55:00.233365Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T17:59:00.972138Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T18:16:00.340677Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T18:31:00.813920Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 1,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T18:45:00.328096Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T19:05:00.562203Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T19:08:00.114626Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T19:11:00.543899Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T19:14:00.406216Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T19:17:00.305323Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T19:28:00.867823Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T19:35:00.308721Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T19:53:00.486097Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T20:11:00.188503Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T20:30:00.412160Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T20:46:00.187567Z",
+    "browser": "Chrome",
+    "url": "https://github.com/corp-internal/ai-platform",
+    "title": "ai-platform",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T20:54:00.094560Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T21:01:00.768881Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T21:06:00.471228Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T21:24:00.402744Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T21:31:00.577079Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T21:38:00.592960Z",
+    "browser": "Chrome",
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "title": "pods",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T21:44:00.806519Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 1,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T21:55:00.765630Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T22:02:00.942189Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T22:04:00.802575Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T22:20:00.896963Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T22:22:00.925581Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T22:30:00.691505Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T22:45:00.083262Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T22:47:00.925020Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T23:06:00.051295Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T23:09:00.365973Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-15T23:12:00.606174Z",
+    "browser": "Chrome",
+    "url": "https://calendar.google.com",
+    "title": "calendar.google.com",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T23:24:00.051413Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 1,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-15T23:31:00.704737Z",
+    "browser": "Chrome",
+    "url": "https://jira.corp.internal/browse/AI-1847",
+    "title": "AI-1847",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-15T23:51:00.589485Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 2,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T00:11:00.976727Z",
+    "browser": "Chrome",
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "title": "pods",
+    "visit_count": 1,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T00:22:00.386473Z",
+    "browser": "Chrome",
+    "url": "https://kubernetes.io/docs/concepts/workloads/pods/",
+    "title": "pods",
+    "visit_count": 4,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T00:37:00.068079Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist?verify=1",
+    "title": "llm-deployment-checklist?verify=1",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T00:43:00.728361Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T01:01:00.550131Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 2,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T01:09:00.061010Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 1,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T01:27:00.507157Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 5,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T01:38:00.638419Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T01:56:00.653518Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T02:16:00.544951Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 4,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T02:23:00.244026Z",
+    "browser": "Chrome",
+    "url": "https://gmail.com",
+    "title": "gmail.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T02:25:00.025151Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T02:30:00.889265Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 2,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T02:45:00.047702Z",
+    "browser": "Chrome",
+    "url": "https://registry.corp.internal/ai-gateway/legacy",
+    "title": "legacy",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T03:04:00.668470Z",
+    "browser": "Chrome",
+    "url": "https://miro.com/app/board/uXjVNr8a9qM=/",
+    "title": "uXjVNr8a9qM=",
+    "visit_count": 2,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T03:12:00.295307Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 3,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T03:23:00.531302Z",
+    "browser": "Chrome",
+    "url": "https://docs.anthropic.com/claude/reference/messages",
+    "title": "messages",
+    "visit_count": 5,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T03:25:00.719150Z",
+    "browser": "Chrome",
+    "url": "https://confluence.corp.internal/display/AIPLATFORM/AgentDeployment",
+    "title": "AgentDeployment",
+    "visit_count": 3,
+    "transition": "typed"
+  },
+  {
+    "timestamp": "2024-03-16T03:39:00.596557Z",
+    "browser": "Chrome",
+    "url": "https://slack.com",
+    "title": "slack.com",
+    "visit_count": 5,
+    "transition": "link"
+  },
+  {
+    "timestamp": "2024-03-16T03:46:00.346569Z",
+    "browser": "Chrome",
+    "url": "https://stackoverflow.com/questions/tagged/langchain",
+    "title": "langchain",
+    "visit_count": 3,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T04:03:00.835981Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 1,
+    "transition": "auto_bookmark"
+  },
+  {
+    "timestamp": "2024-03-16T04:09:00.162934Z",
+    "browser": "Chrome",
+    "url": "https://devtechblog.io/tutorials/llm-deployment-checklist",
+    "title": "llm-deployment-checklist",
+    "visit_count": 4,
+    "transition": "auto_bookmark"
+  }
+]

@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:45:13 GMT
+Content-Type: application/json
+Content-Length: 399
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Link: </_discovery>; rel="service-desc"
+
+{"id":2,"jsonrpc":"2.0","result":{"apiKey":"hvn_adm_bd146ce5bce4bf529cebc886c6aaa3ef0d16ac84c653c68c","createdAt":"2024-01-15T08:00:00Z","department":"Platform Engineering","displayName":"Halvane Admin","email":"admin@halvane.example","id":1,"passwordHash":"7451a1cecdb56b4ca6f58a98df8e416f8ba65ce9e4ceb8c57303bb0d13f649a3","permissions":["read","write","admin","debug","internal"],"role":"admin"}}

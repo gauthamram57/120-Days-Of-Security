@@ -1,0 +1,110 @@
+[
+  {
+    "filename": "CHROME.EXE-044BBA02.pf",
+    "process_name": "CHROME.EXE",
+    "process_path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "run_count": 411,
+    "last_run": "2024-03-15T13:59:00.778656Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "CODE.EXE-010B524F.pf",
+    "process_name": "CODE.EXE",
+    "process_path": "C:\\Program Files\\Microsoft VS Code\\Code.exe",
+    "run_count": 437,
+    "last_run": "2024-03-15T15:19:00.592385Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "GIT.EXE-031EBCDA.pf",
+    "process_name": "GIT.EXE",
+    "process_path": "C:\\Program Files\\Git\\bin\\git.exe",
+    "run_count": 294,
+    "last_run": "2024-03-15T15:01:00.218379Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "PYTHON.EXE-05371927.pf",
+    "process_name": "PYTHON.EXE",
+    "process_path": "C:\\Python311\\python.exe",
+    "run_count": 360,
+    "last_run": "2024-03-15T12:51:00.960691Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "KUBECTL.EXE-036CC066.pf",
+    "process_name": "KUBECTL.EXE",
+    "process_path": "C:\\Users\\maya.chen\\AppData\\Local\\Microsoft\\WinGet\\Packages\\kubectl.exe",
+    "run_count": 43,
+    "last_run": "2024-03-15T09:17:00.881578Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "OUTLOOK.EXE-00D86E37.pf",
+    "process_name": "OUTLOOK.EXE",
+    "process_path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\OUTLOOK.EXE",
+    "run_count": 183,
+    "last_run": "2024-03-15T13:40:00.560226Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "SLACK.EXE-01EC7E4F.pf",
+    "process_name": "SLACK.EXE",
+    "process_path": "C:\\Users\\maya.chen\\AppData\\Local\\slack\\Slack.exe",
+    "run_count": 302,
+    "last_run": "2024-03-15T16:24:00.196481Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "TEAMS.EXE-055B8A74.pf",
+    "process_name": "TEAMS.EXE",
+    "process_path": "C:\\Program Files (x86)\\Microsoft\\Teams\\current\\Teams.exe",
+    "run_count": 69,
+    "last_run": "2024-03-15T11:45:00.899488Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "DOCKER.EXE-031CAEC2.pf",
+    "process_name": "DOCKER.EXE",
+    "process_path": "C:\\Program Files\\Docker\\Docker\\Docker Desktop.exe",
+    "run_count": 373,
+    "last_run": "2024-03-15T07:17:00.433973Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "POWERSHELL.EXE-014A5989.pf",
+    "process_name": "POWERSHELL.EXE",
+    "process_path": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "run_count": 264,
+    "last_run": "2024-03-15T10:23:00.473858Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "MSUPDATE_CHECK.EXE-9A3F2C01.pf",
+    "process_name": "MSUPDATE_CHECK.EXE",
+    "process_path": "C:\\USERS\\MAYA.CHEN\\APPDATA\\ROAMING\\MICROSOFT\\WINDOWS\\MSUPDATE_CHECK.EXE",
+    "run_count": 5,
+    "last_run": "2024-03-15T16:42:11.000000Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  },
+  {
+    "filename": "CERTUTIL.EXE-7B2A1C03.pf",
+    "process_name": "CERTUTIL.EXE",
+    "process_path": "C:\\WINDOWS\\SYSTEM32\\CERTUTIL.EXE",
+    "run_count": 2,
+    "last_run": "2024-03-15T09:25:03.000000Z",
+    "volume_serial": "3A7F-B2C1",
+    "volume_path": "\\VOLUME{01d9f3a7b2c18000-3a7fb2c1}"
+  }
+]

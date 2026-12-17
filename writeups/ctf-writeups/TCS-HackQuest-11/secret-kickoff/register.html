@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Secret Kickoff custom cryptography challenge"
+    >
+
+    <title>
+        
+Register | Secret Kickoff
+
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/static/style.css"
+    >
+
+    
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+
+        <a
+            class="site-name"
+            href="/login"
+        >
+            Secret Kickoff
+        </a>
+
+        
+
+    </div>
+</header>
+
+<main class="page-container">
+
+    
+        
+    
+
+    
+
+<div class="auth-wrapper">
+
+    <section
+        class="auth-card"
+        aria-labelledby="register-heading"
+    >
+
+        <div class="auth-heading">
+
+            <p class="section-label">
+                Player Registration
+            </p>
+
+            <h1 id="register-heading">
+                Create an account
+            </h1>
+
+            <p class="auth-description">
+                Register to receive your
+                player-specific challenge artifact.
+            </p>
+
+        </div>
+
+
+        <form
+            method="POST"
+            action="/register"
+            class="form"
+        >
+
+            <!-- =========================================
+                 USERNAME
+                 ========================================= -->
+
+            <div class="form-group">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    id="username"
+                    name="username"
+                    type="text"
+                    value=""
+                    placeholder="Choose a username"
+                    autocomplete="username"
+                    autocapitalize="none"
+                    spellcheck="false"
+                    minlength="3"
+                    maxlength="40"
+                    pattern="[A-Za-z0-9_-]+"
+                    title="Use only letters, numbers, underscores, and hyphens."
+                    aria-describedby="username-help"
+                    required
+                    autofocus
+                >
+
+                <small id="username-help">
+                    Use 3 to 40 letters, numbers,
+                    underscores, or hyphens.
+                </small>
+
+            </div>
+
+
+            <!-- =========================================
+                 PASSWORD
+                 ========================================= -->
+
+            <div class="form-group">
+
+                <label for="password">
+                    Password
+                </label>
+
+                <div class="password-input-wrapper">
+
+                    <input
+                        id="password"
+                        name="password"
+                        type="password"
+                        placeholder="Minimum 10 characters"
+                        autocomplete="new-password"
+                        minlength="10"
+                        aria-describedby="password-help"
+                        required
+                    >
+
+                    <button
+                        class="password-toggle"
+                        type="button"
+                        data-password-toggle="password"
+                        aria-label="Show password"
+                        aria-pressed="false"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+                <small id="password-help">
+                    The password must contain at least
+                    10 characters.
+                </small>
+
+            </div>
+
+
+            <!-- =========================================
+                 CONFIRM PASSWORD
+                 ========================================= -->
+
+            <div class="form-group">
+
+                <label for="confirm_password">
+                    Confirm password
+                </label>
+
+                <div class="password-input-wrapper">
+
+                    <input
+                        id="confirm_password"
+                        name="confirm_password"
+                        type="password"
+                        placeholder="Enter the password again"
+                        autocomplete="new-password"
+                        minlength="10"
+                        aria-describedby="password-match-status"
+                        required
+                    >
+
+                    <button
+                        class="password-toggle"
+                        type="button"
+                        data-password-toggle="confirm_password"
+                        aria-label="Show confirmed password"
+                        aria-pressed="false"
+                    >
+                        Show
+                    </button>
+
+                </div>
+
+                <small
+                    id="password-match-status"
+                    class="password-status"
+                    aria-live="polite"
+                >
+                    Enter the same password again.
+                </small>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="button button-primary button-full"
+            >
+                Register
+            </button>
+
+        </form>
+
+
+        <p class="auth-switch">
+
+            Already have an account?
+
+            <a href="/login">
+                Login
+            </a>
+
+        </p>
+
+    </section>
+
+</div>
+
+
+
+    
+
+</main>
+
+<footer class="site-footer">
+    Secret Kickoff · Custom Cryptography Challenge
+</footer>
+
+
+
+<script>
+(function () {
+
+    "use strict";
+
+
+    /* ==============================================
+       SHOW / HIDE PASSWORD
+       ============================================== */
+
+    const toggleButtons =
+        document.querySelectorAll(
+            "[data-password-toggle]"
+        );
+
+    toggleButtons.forEach(
+        function (toggleButton) {
+
+            const inputId =
+                toggleButton.dataset.passwordToggle;
+
+            const passwordInput =
+                document.getElementById(
+                    inputId
+                );
+
+            if (!passwordInput) {
+                return;
+            }
+
+            toggleButton.addEventListener(
+                "click",
+                function () {
+
+                    const passwordIsHidden =
+                        passwordInput.type ===
+                        "password";
+
+                    passwordInput.type =
+                        passwordIsHidden
+                            ? "text"
+                            : "password";
+
+                    toggleButton.textContent =
+                        passwordIsHidden
+                            ? "Hide"
+                            : "Show";
+
+                    toggleButton.setAttribute(
+                        "aria-pressed",
+                        passwordIsHidden
+                            ? "true"
+                            : "false"
+                    );
+
+                    passwordInput.focus();
+
+                }
+            );
+
+        }
+    );
+
+
+    /* ==============================================
+       PASSWORD MATCH
+       ============================================== */
+
+    const password =
+        document.getElementById(
+            "password"
+        );
+
+    const confirmPassword =
+        document.getElementById(
+            "confirm_password"
+        );
+
+    const passwordStatus =
+        document.getElementById(
+            "password-match-status"
+        );
+
+    const form =
+        document.querySelector(
+            "form[action*='register']"
+        );
+
+
+    function updatePasswordStatus() {
+
+        if (
+            !password
+            || !confirmPassword
+            || !passwordStatus
+        ) {
+            return true;
+        }
+
+
+        if (!confirmPassword.value) {
+
+            passwordStatus.textContent =
+                "Enter the same password again.";
+
+            passwordStatus.className =
+                "password-status";
+
+            confirmPassword.setCustomValidity(
+                ""
+            );
+
+            return false;
+        }
+
+
+        if (
+            password.value
+            !== confirmPassword.value
+        ) {
+
+            passwordStatus.textContent =
+                "Passwords do not match.";
+
+            passwordStatus.className =
+                "password-status status-error";
+
+            confirmPassword.setCustomValidity(
+                "Passwords do not match."
+            );
+
+            return false;
+        }
+
+
+        passwordStatus.textContent =
+            "Passwords match.";
+
+        passwordStatus.className =
+            "password-status status-success";
+
+        confirmPassword.setCustomValidity(
+            ""
+        );
+
+        return true;
+    }
+
+
+    if (
+        password
+        && confirmPassword
+    ) {
+
+        password.addEventListener(
+            "input",
+            updatePasswordStatus
+        );
+
+        confirmPassword.addEventListener(
+            "input",
+            updatePasswordStatus
+        );
+
+    }
+
+
+    if (form) {
+
+        form.addEventListener(
+            "submit",
+            function (event) {
+
+                if (
+                    !updatePasswordStatus()
+                ) {
+
+                    event.preventDefault();
+
+                    confirmPassword
+                        .reportValidity();
+
+                }
+
+            }
+        );
+
+    }
+
+})();
+</script>
+
+
+
+</body>
+</html>

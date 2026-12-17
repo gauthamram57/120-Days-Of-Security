@@ -1,0 +1,33 @@
+Subject: TCS HackQuest 11 — Open Source Secrets (400) — Challenge appears incomplete (CT20265010162)
+
+To: careers@tcs.com
+
+Respected HackQuest Team,
+
+I am Gautham R (CT/DT ID: CT20265010162), participating in TCS HackQuest 11 — Round 1.
+
+I have solved all original challenges except "Open Source Secrets" (400 points). I believe the challenge is currently incomplete, and I am reporting it with the evidence below.
+
+What the challenge provides:
+- A landing page at http://challenge.tcshackquest.com:36417/
+- An expired Flask session cookie for {"user_id":1,"username":"camy-anderson","role":"user"}
+
+What I recovered:
+- The Flask SECRET_KEY is "papamama". I verified it against the expired cookie and successfully forged an admin session cookie.
+- The GitHub profile https://github.com/camy-anderson (found from the cookie username) contains a commit history that reveals the old handle "camdy1845" and a featured repository: https://github.com/camy-anderson/To-do-List.
+
+The blocker:
+- The deployed app exposes only "/" and "/static/*". /admin, /dashboard, /tasks, /secrets and every other admin/dashboard route return 404, even with a valid admin session. The CSS still contains the original admin/secret classes (.admin-header, .secret-list, .secret-value, .admin-info-grid), which proves the admin page existed in the source but was not deployed.
+- https://github.com/camy-anderson/To-do-List returns 404 from the web UI, the GitHub API, and git. The old handle https://github.com/camdy1845 is also 404.
+- No copy of the repository exists in the Wayback Machine, Common Crawl (2024-2026), Software Heritage, GH Archive, Docker Hub, GHCR, or GitHub Pages. The GitHub account has no public events.
+- The flag validator requires HQ11{<32 hex>}; the recovered Flask secret is not the flag. I tested one format-valid derived value and it was rejected. I did not brute-force the flag or the portal.
+
+Conclusion:
+The flag-bearing admin page that the CSS expects is not deployed, and the source repository is deleted/private. The challenge cannot be completed from the provided artifacts in its current state.
+
+Request:
+Please restore camy-anderson/To-do-List (or provide the original source/admin template), deploy the admin route, or provide the flag/credit for this challenge. I have preserved the full investigation (commands, screenshots, cookie, GitHub history, archive checks) in my local report and can share any additional details.
+
+Thank you,
+Gautham R
+CT/DT ID: CT20265010162

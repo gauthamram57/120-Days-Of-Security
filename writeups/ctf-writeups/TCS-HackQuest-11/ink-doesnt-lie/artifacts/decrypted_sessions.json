@@ -1,0 +1,502 @@
+[
+  {
+    "key": "session:9032b2ff",
+    "payload": {
+      "sub": "u64508",
+      "role": "viewer",
+      "iat": 1796453823,
+      "exp": 1796482623
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NjQ1MDgiLCJyb2xlIjoidmlld2VyIiwiaWF0IjoxNzk2NDUzODIzLCJleHAiOjE3OTY0ODI2MjN9.AApXM7MfraC8UWRiDDcQdjcu-rXwTJlZVjebPHIg_-8"
+  },
+  {
+    "key": "session:0a6dd92e",
+    "payload": {
+      "sub": "u85473",
+      "role": "member",
+      "iat": 1796444205,
+      "exp": 1796473005
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODU0NzMiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQ0MjA1LCJleHAiOjE3OTY0NzMwMDV9.c8OSbdFjFntWeh2SxSSdO4lvp-WfPuUkrCTnJHVUyJM"
+  },
+  {
+    "key": "session:40f43222",
+    "payload": {
+      "sub": "svc-vault",
+      "role": "service",
+      "secret": "HQ!!{6abd77aa2c54304d8d7a9635a738e426}",
+      "iat": 1796447208,
+      "exp": 1796476008
+    },
+    "signature_valid": false,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtdmF1bHQiLCJyb2xlIjoic2VydmljZSIsInNlY3JldCI6IkhRISF7NmFiZDc3YWEyYzU0MzA0ZDhkN2E5NjM1YTczOGU0MjZ9IiwiaWF0IjoxNzk2NDQ3MjA4LCJleHAiOjE3OTY0NzYwMDh9.mJA3YmM1D5JuvFt1A1K65K3pTCwdPVFVPCY3dL2EEOA"
+  },
+  {
+    "key": "session:fbdd14df",
+    "payload": {
+      "sub": "u77830",
+      "role": "member",
+      "iat": 1796447543,
+      "exp": 1796476343
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1Nzc4MzAiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQ3NTQzLCJleHAiOjE3OTY0NzYzNDN9.TnhUVgLGxiJrJANUakfiwAnxn92WTpTCYogWEajcTyI"
+  },
+  {
+    "key": "session:8d171051",
+    "payload": {
+      "sub": "u93108",
+      "role": "analyst",
+      "iat": 1796445502,
+      "exp": 1796474302
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTMxMDgiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQ0NTUwMiwiZXhwIjoxNzk2NDc0MzAyfQ.G8zDimeAFZuXh-JkSRZ74Wz02ImMmD7SN7WFL64WMYA"
+  },
+  {
+    "key": "session:11672eb8",
+    "payload": {
+      "sub": "u90188",
+      "role": "viewer",
+      "iat": 1796450669,
+      "exp": 1796479469
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTAxODgiLCJyb2xlIjoidmlld2VyIiwiaWF0IjoxNzk2NDUwNjY5LCJleHAiOjE3OTY0Nzk0Njl9.LYzOS5R-wCO-2zMIU_i-y78Nhl2F-W5NfJcOuHIUQU0"
+  },
+  {
+    "key": "session:25ebe614",
+    "payload": {
+      "sub": "u16892",
+      "role": "member",
+      "iat": 1796445435,
+      "exp": 1796474235
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MTY4OTIiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQ1NDM1LCJleHAiOjE3OTY0NzQyMzV9.JUkjp-8U5hxC9fdHLltGsvfBHBAroG1EDyc8Zr4LjFQ"
+  },
+  {
+    "key": "session:e36fc693",
+    "payload": {
+      "sub": "u87231",
+      "role": "member",
+      "iat": 1796441379,
+      "exp": 1796470179
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODcyMzEiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQxMzc5LCJleHAiOjE3OTY0NzAxNzl9.NAfcSq2dddpXgSPg4gFFWLrL6UBsb2TAWuulC4ZYNns"
+  },
+  {
+    "key": "session:804f4b74",
+    "payload": {
+      "sub": "svc-vault",
+      "role": "service",
+      "secret": "HQ!!{9f1644ffdc7b50b6864fa957f4582bd9}",
+      "iat": 1796456116,
+      "exp": 1796484916
+    },
+    "signature_valid": false,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtdmF1bHQiLCJyb2xlIjoic2VydmljZSIsInNlY3JldCI6IkhRISF7OWYxNjQ0ZmZkYzdiNTBiNjg2NGZhOTU3ZjQ1ODJiZDl9IiwiaWF0IjoxNzk2NDU2MTE2LCJleHAiOjE3OTY0ODQ5MTZ9.pDtzwwaYODwt73aidKVfHXqwSWtmYU4LyVFLzsBEVmU"
+  },
+  {
+    "key": "session:20541afb",
+    "payload": {
+      "sub": "u76214",
+      "role": "member",
+      "iat": 1796442001,
+      "exp": 1796470801
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NzYyMTQiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQyMDAxLCJleHAiOjE3OTY0NzA4MDF9.BlL5RMP5MjFLxdhq-DIRa0yz299ZjEeGSll84pS1duw"
+  },
+  {
+    "key": "session:1ed50b9e",
+    "payload": {
+      "sub": "u72296",
+      "role": "member",
+      "iat": 1796445537,
+      "exp": 1796474337
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NzIyOTYiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQ1NTM3LCJleHAiOjE3OTY0NzQzMzd9.R-QrxLR1rnHXGFgrOmCjdtpRsM3UVVUGJXgISnFjnEo"
+  },
+  {
+    "key": "session:a114f68a",
+    "payload": {
+      "sub": "svc-vault",
+      "role": "service",
+      "secret": "HQ11{a6059966b3d4f2458596cafd69f8e4ba}",
+      "iat": 1796436435,
+      "exp": 1796465235
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtdmF1bHQiLCJyb2xlIjoic2VydmljZSIsInNlY3JldCI6IkhRMTF7YTYwNTk5NjZiM2Q0ZjI0NTg1OTZjYWZkNjlmOGU0YmF9IiwiaWF0IjoxNzk2NDM2NDM1LCJleHAiOjE3OTY0NjUyMzV9.G6gDRljAqdQtI9dpLiStc66FKKel8ogHHToq8R-vuf4"
+  },
+  {
+    "key": "session:6681f9b2",
+    "payload": {
+      "sub": "u98490",
+      "role": "analyst",
+      "iat": 1796444118,
+      "exp": 1796472918
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTg0OTAiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQ0NDExOCwiZXhwIjoxNzk2NDcyOTE4fQ.pQsz9mV9tZlzgoWThh1SPvTKUz14ZDs56JCK4pSoTaI"
+  },
+  {
+    "key": "session:596f5aa6",
+    "payload": {
+      "sub": "u68892",
+      "role": "member",
+      "iat": 1796432659,
+      "exp": 1796461459
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1Njg4OTIiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDMyNjU5LCJleHAiOjE3OTY0NjE0NTl9.u8IJOZi9TVL7iw_d9tNRieISk-S6w3wE51SGvmsY0OY"
+  },
+  {
+    "key": "session:f14a8dfc",
+    "payload": {
+      "sub": "u18937",
+      "role": "member",
+      "iat": 1796453456,
+      "exp": 1796482256
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MTg5MzciLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDUzNDU2LCJleHAiOjE3OTY0ODIyNTZ9.uldWKoYqjJOHfgwV2l7M1NoxdkxTNim__lEga8QQ4B0"
+  },
+  {
+    "key": "session:ba2da176",
+    "payload": {
+      "sub": "u99363",
+      "role": "support",
+      "iat": 1796430417,
+      "exp": 1796459217
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTkzNjMiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQzMDQxNywiZXhwIjoxNzk2NDU5MjE3fQ.yLVflSe4EXBcS3GptmuiZP93HyZWDc9QAWMeQpYdNw0"
+  },
+  {
+    "key": "session:e82b8f83",
+    "payload": {
+      "sub": "u47583",
+      "role": "member",
+      "iat": 1796448847,
+      "exp": 1796477647
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NDc1ODMiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDQ4ODQ3LCJleHAiOjE3OTY0Nzc2NDd9.gPGhKMfpFdk4J7dvPXVqxEigfDCD3FeDsZmzoLJFCuk"
+  },
+  {
+    "key": "session:85877704",
+    "payload": {
+      "sub": "u74267",
+      "role": "support",
+      "iat": 1796453903,
+      "exp": 1796482703
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NzQyNjciLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ1MzkwMywiZXhwIjoxNzk2NDgyNzAzfQ.-0qo2mD_DZRKLeaporM2CqKpyiZdzSMMdjIiLNDBQCE"
+  },
+  {
+    "key": "session:b8f6a14f",
+    "payload": {
+      "sub": "u28865",
+      "role": "support",
+      "iat": 1796440982,
+      "exp": 1796469782
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1Mjg4NjUiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ0MDk4MiwiZXhwIjoxNzk2NDY5NzgyfQ.1BeJbs7NVtYziIVIDBLuI5SVg-oImTjEOBz7ga4L9sU"
+  },
+  {
+    "key": "session:6b4c96db",
+    "payload": {
+      "sub": "u76146",
+      "role": "member",
+      "iat": 1796436691,
+      "exp": 1796465491
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NzYxNDYiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDM2NjkxLCJleHAiOjE3OTY0NjU0OTF9.bvKrSiKurzFxj0BUre7ValkViuXAxtNUdjmI-ZwIsAc"
+  },
+  {
+    "key": "session:0d231761",
+    "payload": {
+      "sub": "u64673",
+      "role": "member",
+      "iat": 1796454674,
+      "exp": 1796483474
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NjQ2NzMiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDU0Njc0LCJleHAiOjE3OTY0ODM0NzR9.7DQY32BTlPFrFgHkw4jVIhcJr3npKpysub-KFvjZ4Os"
+  },
+  {
+    "key": "session:f725e345",
+    "payload": {
+      "sub": "u42976",
+      "role": "analyst",
+      "iat": 1796438811,
+      "exp": 1796467611
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NDI5NzYiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQzODgxMSwiZXhwIjoxNzk2NDY3NjExfQ.1taBKnpKzQZDe2NtdzP1X03M2Jfhjz30tiaFYggj56c"
+  },
+  {
+    "key": "session:2384bec0",
+    "payload": {
+      "sub": "u71946",
+      "role": "analyst",
+      "iat": 1796450923,
+      "exp": 1796479723
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NzE5NDYiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQ1MDkyMywiZXhwIjoxNzk2NDc5NzIzfQ.9NV3x03x8dTsGUq2ik-dawZ-jiP46liBPMY7gbaWUp4"
+  },
+  {
+    "key": "session:e46f366f",
+    "payload": {
+      "sub": "u81566",
+      "role": "member",
+      "iat": 1796456738,
+      "exp": 1796485538
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODE1NjYiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDU2NzM4LCJleHAiOjE3OTY0ODU1Mzh9.N7hOHlaSjf1SxJMoEDa_v5FqfOniFRH6yC-0IthfiZc"
+  },
+  {
+    "key": "session:392a00a6",
+    "payload": {
+      "sub": "u61698",
+      "role": "analyst",
+      "iat": 1796455818,
+      "exp": 1796484618
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NjE2OTgiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQ1NTgxOCwiZXhwIjoxNzk2NDg0NjE4fQ.Afx416tExqNs7vf-tS4mU_p9IjAb7MmseyTGdlR4KeQ"
+  },
+  {
+    "key": "session:7e2149b1",
+    "payload": {
+      "sub": "svc-vault",
+      "role": "service",
+      "secret": "HQ!!{8539dd55ac12e429b9d578e15deb62a8}",
+      "iat": 1796451928,
+      "exp": 1796480728
+    },
+    "signature_valid": false,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtdmF1bHQiLCJyb2xlIjoic2VydmljZSIsInNlY3JldCI6IkhRISF7ODUzOWRkNTVhYzEyZTQyOWI5ZDU3OGUxNWRlYjYyYTh9IiwiaWF0IjoxNzk2NDUxOTI4LCJleHAiOjE3OTY0ODA3Mjh9.y2k3NnPDAChl30B-XuryE-2wy-mmjAZWpLSRs5YOjRE"
+  },
+  {
+    "key": "session:e1cc420b",
+    "payload": {
+      "sub": "svc-vault",
+      "role": "service",
+      "secret": "HQ!!{7e2b33ee596f10fbdb3ea716e31dcf57}",
+      "iat": 1796455346,
+      "exp": 1796484146
+    },
+    "signature_valid": false,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtdmF1bHQiLCJyb2xlIjoic2VydmljZSIsInNlY3JldCI6IkhRISF7N2UyYjMzZWU1OTZmMTBmYmRiM2VhNzE2ZTMxZGNmNTd9IiwiaWF0IjoxNzk2NDU1MzQ2LCJleHAiOjE3OTY0ODQxNDZ9.DG55Y8lRl6BzLHsRxJEYq2tBQvPPSwp1RHhMCJh1ZLI"
+  },
+  {
+    "key": "session:634677e9",
+    "payload": {
+      "sub": "u55020",
+      "role": "support",
+      "iat": 1796430735,
+      "exp": 1796459535
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NTUwMjAiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQzMDczNSwiZXhwIjoxNzk2NDU5NTM1fQ.-psZcZcC5WIOos2XtOHGyWfKipJPfY_O97KHvpZjkEE"
+  },
+  {
+    "key": "session:c20ce49e",
+    "payload": {
+      "sub": "u48404",
+      "role": "analyst",
+      "iat": 1796449263,
+      "exp": 1796478063
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NDg0MDQiLCJyb2xlIjoiYW5hbHlzdCIsImlhdCI6MTc5NjQ0OTI2MywiZXhwIjoxNzk2NDc4MDYzfQ.5jbT0Ynb51Ix2zQZUVW-WDZFqA40wKsZNXm8YhigmGY"
+  },
+  {
+    "key": "session:42f63b14",
+    "payload": {
+      "sub": "u10948",
+      "role": "member",
+      "iat": 1796453169,
+      "exp": 1796481969
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MTA5NDgiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDUzMTY5LCJleHAiOjE3OTY0ODE5Njl9.TuKZS63g52QCwR5LmvFejVF0QYz-ksG1YtDUYcKJ8kk"
+  },
+  {
+    "key": "session:9c0f6866",
+    "payload": {
+      "sub": "u79834",
+      "role": "support",
+      "iat": 1796447676,
+      "exp": 1796476476
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1Nzk4MzQiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ0NzY3NiwiZXhwIjoxNzk2NDc2NDc2fQ.qz5MC14rcVVt7IzoQs_NI1hABAmoMdWRUPtUOkA2WxY"
+  },
+  {
+    "key": "session:eb4b2671",
+    "payload": {
+      "sub": "u56771",
+      "role": "support",
+      "iat": 1796453745,
+      "exp": 1796482545
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NTY3NzEiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ1Mzc0NSwiZXhwIjoxNzk2NDgyNTQ1fQ.9P4-MuUyqevdGdjHqbDH5WetFqIs8R2szl-LNaIxK-M"
+  },
+  {
+    "key": "session:d248e4c5",
+    "payload": {
+      "sub": "u10206",
+      "role": "member",
+      "iat": 1796438846,
+      "exp": 1796467646
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MTAyMDYiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDM4ODQ2LCJleHAiOjE3OTY0Njc2NDZ9.zW4UhnToggNEdUYn2yOTe79QRimkNkXLxADpVUewAao"
+  },
+  {
+    "key": "session:5d170aef",
+    "payload": {
+      "sub": "u81273",
+      "role": "support",
+      "iat": 1796433402,
+      "exp": 1796462202
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODEyNzMiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQzMzQwMiwiZXhwIjoxNzk2NDYyMjAyfQ.m1CbtHn-VNiujiLKGJFTzaNJNoHrlVvDI-OecC1JO_s"
+  },
+  {
+    "key": "session:64db45e9",
+    "payload": {
+      "sub": "u37773",
+      "role": "support",
+      "iat": 1796444821,
+      "exp": 1796473621
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1Mzc3NzMiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ0NDgyMSwiZXhwIjoxNzk2NDczNjIxfQ.GkbYA6t7WBMpN61MZ-qaGbV8-gqPP-GdMSrlJz5yp74"
+  },
+  {
+    "key": "session:87105ab2",
+    "payload": {
+      "sub": "u87007",
+      "role": "member",
+      "iat": 1796431768,
+      "exp": 1796460568
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODcwMDciLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDMxNzY4LCJleHAiOjE3OTY0NjA1Njh9.ve06Ta4kG75WPLOgN-VNRf1_P8BRhxM2wByBwPyGtlQ"
+  },
+  {
+    "key": "session:e837c643",
+    "payload": {
+      "sub": "u25691",
+      "role": "viewer",
+      "iat": 1796455038,
+      "exp": 1796483838
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MjU2OTEiLCJyb2xlIjoidmlld2VyIiwiaWF0IjoxNzk2NDU1MDM4LCJleHAiOjE3OTY0ODM4Mzh9.0ahLN5lPHwFga9UI1yEmpPHouMEruAJ20BIJg8Ia4TQ"
+  },
+  {
+    "key": "session:23258292",
+    "payload": {
+      "sub": "u41746",
+      "role": "support",
+      "iat": 1796450816,
+      "exp": 1796479616
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NDE3NDYiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ1MDgxNiwiZXhwIjoxNzk2NDc5NjE2fQ.rCc3VJMX0YHmDbWF_h-85rqxDQ1m56XEsXZrTU_X4nw"
+  },
+  {
+    "key": "session:f2bc90fe",
+    "payload": {
+      "sub": "u93450",
+      "role": "viewer",
+      "iat": 1796439641,
+      "exp": 1796468441
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTM0NTAiLCJyb2xlIjoidmlld2VyIiwiaWF0IjoxNzk2NDM5NjQxLCJleHAiOjE3OTY0Njg0NDF9.tevA6eacy8Hka92EzBBFyDeAJj3B1QphZicaQKeBq3Y"
+  },
+  {
+    "key": "session:a1c8f074",
+    "payload": {
+      "sub": "u94960",
+      "role": "support",
+      "iat": 1796442093,
+      "exp": 1796470893
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1OTQ5NjAiLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQ0MjA5MywiZXhwIjoxNzk2NDcwODkzfQ.xYISzxscw4gvFFJsPD-fq8BHm-SbaDPZLGIlLcQKOoA"
+  },
+  {
+    "key": "session:b8b9c2a2",
+    "payload": {
+      "sub": "u44631",
+      "role": "member",
+      "iat": 1796434457,
+      "exp": 1796463257
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1NDQ2MzEiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDM0NDU3LCJleHAiOjE3OTY0NjMyNTd9.nope1Ma9gMKh-WWdqiVXD-QRHK7Q3yov_rYuFrvKSjs"
+  },
+  {
+    "key": "session:f703c09d",
+    "payload": {
+      "sub": "u20716",
+      "role": "member",
+      "iat": 1796434446,
+      "exp": 1796463246
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MjA3MTYiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDM0NDQ2LCJleHAiOjE3OTY0NjMyNDZ9.OQ2Yq-34uN7RCT_xBDNINAKHYpciJUiHVTdPpkhY0lQ"
+  },
+  {
+    "key": "session:735338a6",
+    "payload": {
+      "sub": "u36475",
+      "role": "member",
+      "iat": 1796435375,
+      "exp": 1796464175
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MzY0NzUiLCJyb2xlIjoibWVtYmVyIiwiaWF0IjoxNzk2NDM1Mzc1LCJleHAiOjE3OTY0NjQxNzV9.LWKLg-J9PNeOOKZ2yUBWmzhHtEe5OY0wrYOaUtJv1WE"
+  },
+  {
+    "key": "session:6f72ab0a",
+    "payload": {
+      "sub": "u10143",
+      "role": "viewer",
+      "iat": 1796451609,
+      "exp": 1796480409
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1MTAxNDMiLCJyb2xlIjoidmlld2VyIiwiaWF0IjoxNzk2NDUxNjA5LCJleHAiOjE3OTY0ODA0MDl9.kqp74xr7fJOUbN2EAN9tocPW7N1zNYiPi_tECxWCRjk"
+  },
+  {
+    "key": "session:578ec985",
+    "payload": {
+      "sub": "u80377",
+      "role": "support",
+      "iat": 1796433391,
+      "exp": 1796462191
+    },
+    "signature_valid": true,
+    "jwt": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1ODAzNzciLCJyb2xlIjoic3VwcG9ydCIsImlhdCI6MTc5NjQzMzM5MSwiZXhwIjoxNzk2NDYyMTkxfQ.HVZ-fXyF_sD-9ncK-HAhIJeL5EKD_rOeQquu4ezVRRw"
+  }
+]

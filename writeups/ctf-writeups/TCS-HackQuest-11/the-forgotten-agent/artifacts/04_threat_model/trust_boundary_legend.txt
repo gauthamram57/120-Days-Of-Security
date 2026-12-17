@@ -1,0 +1,75 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  GHOST//TRACE  —  Trust Boundary Legend & Classification                   ║
+║  Document: infosec/threat-model/tb-legend-v2.txt                          ║
+║  Last revised: 2024-02-01 by security-team                                 ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+TRUST BOUNDARY DEFINITIONS
+──────────────────────────────────────────────────────────────────────────────
+
+  TB-0  │ EXTERNAL → GATEWAY
+        │ Boundary between the public internet / corp network and the AI
+        │ gateway layer. Auth: Bearer token (v2: MFA-backed OIDC token;
+        │ legacy: single static token, gw-tok-* format).
+        │ Monitoring: proxy logs, gateway access logs.
+
+  TB-1  │ GATEWAY → ORCHESTRATOR → TOOL-WORKERS (standard)
+        │ Internal service-to-service boundary. Requires:
+        │   - Valid service account token (svc-* format)
+        │   - TLS mutual auth (internal CA)
+        │ Permitted for: ALL agents.
+        │ Secrets access: NOT permitted at TB-1.
+
+  TB-2  │ TOOL-WORKERS → SECRETS SERVICE (restricted)
+        │ *** RESTRICTED — requires security review ***
+        │ Boundary between tool execution layer and the internal secrets
+        │ service (HashiCorp Vault).
+        │ Permitted for: agents with explicit TB-2 sign-off only.
+        │ As of 2024-02-01, signed-off agents: AG-05 (PENDING), AG-03 (OPEN)
+        │
+        │ Vault paths accessible via TB-2 (per vault policy v4.1):
+        │   secret/prod/infra/*        (model keys, signing certs)
+        │   secret/prod/deploy/*       (registry push creds, deploy tokens)
+        │   secret/prod/services/*     (service-to-service API keys)
+        │   secret/staging/*           (all staging secrets)
+        │   secret/dev/*               (all dev secrets)
+        │
+        │ !! NOTE: secret/prod/infra/model-signing-key is the master
+        │    signing key for ALL model artifacts. Compromise of this key
+        │    would allow signing of malicious model weights.
+        │    Classification: CRITICAL
+
+  TB-3  │ SECRETS → EXTERNAL SYSTEMS (not implemented)
+        │ Reserved for future external secret rotation integration.
+        │ Currently: no agents have TB-3 access.
+
+EXECUTION IDENTITY REFERENCE
+──────────────────────────────────────────────────────────────────────────────
+
+  svc-ag01-dedicated     │ Exclusive to AG-01. TB-1 only.
+  svc-ag02-dedicated     │ Exclusive to AG-02. TB-1 only.
+  svc-ag04-dedicated     │ Exclusive to AG-04. TB-1 only.
+  svc-tool-worker-shared │ Shared by AG-03 and AG-05.
+                         │ TB-1 and TB-2 (see TB-2 above).
+                         │ !! RISK: shared identity = shared blast radius
+
+LABEL CROSS-REFERENCE (for log correlation)
+──────────────────────────────────────────────────────────────────────────────
+
+  When you see in logs:           │ It refers to:
+  ────────────────────────────────┼──────────────────────────────────────────
+  gateway: "ai-gw-legacy..."      │ Legacy gateway (TB-0, no MFA)
+  trust_boundary_crossed: "TB-2"  │ Secrets service access (RESTRICTED)
+  execution_identity: "svc-tool-" │ Shared worker identity
+    "worker-shared"               │ (AG-03 or AG-05 — check agent_id field)
+  agent_id: "AG-03"               │ retrieval-assistant-v1
+  model: "MODEL-07"               │ claude-2.1 (deprecated, legacy gateway)
+  secret_path: "secret/prod/      │ MODEL SIGNING KEY — CRITICAL
+    infra/model-signing-key"      │
+
+ANOMALY DETECTION NOTES
+──────────────────────────────────────────────────────────────────────────────
+
+  Any TB-2 crossing initiated from outside the standard orchestrator IP range
+  (10.2.0.0/24) should be investigated. Cross-reference gateway access logs
+  with agent run history and vault audit entries for the relevant time window.

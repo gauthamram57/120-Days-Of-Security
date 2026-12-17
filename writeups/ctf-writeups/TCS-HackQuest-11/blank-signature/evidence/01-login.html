@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyberpunk Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #00ffea;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #ff00ff;
+      text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .form-signin {
+      background: rgba(0, 0, 0, 0.8);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px #00ffff, 0 0 40px #ff00ff;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      color: #00ffff;
+      font-size: 0.9rem;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 5px;
+      background: #111;
+      color: #0ff;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    input[type="submit"] {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #ff00ff;
+      color: #fff;
+      font-weight: bold;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+      transition: all 0.3s ease-in-out;
+    }
+
+    input[type="submit"]:hover {
+      background: #00ffff;
+      color: #000;
+      box-shadow: 0 0 20px #ff00ff, 0 0 30px #00ffff;
+    }
+
+    .demo-credentials {
+      margin-top: 25px;
+      font-size: 0.85rem;
+      color: #ff00ff;
+    }
+  </style>
+</head>
+<body>
+  <h1>⚡ Cyberpunk Login ⚡</h1>
+  <form class="form-signin" action="/auth" method="POST">
+    <label for="username">Username</label>
+    <input type="text" name="username" placeholder="Enter your username" required autofocus>
+    
+    <label for="password">Password</label>
+    <input type="password" name="password" placeholder="Enter your password" required>
+    
+    <input type="submit" value="ACCESS">
+  </form>
+</body>
+</html>

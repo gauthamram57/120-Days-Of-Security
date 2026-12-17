@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:44:47 GMT
+Content-Type: application/json
+Content-Length: 104
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+
+{"X-Discovery-Token":"096302d7bdaea4f3b86f4c544fed2d0bcd6db19bd37edf82","expiresIn":600,"success":true}

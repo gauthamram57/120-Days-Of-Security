@@ -1,0 +1,70 @@
+== nm
+                 U __libc_start_main@GLIBC_2.34
+00000000000011dd T main
+0000000000001189 t rotate_left
+00000000000011b9 t spice_cipher
+0000000000002020 r TARGET_BYTES
+
+== spice_cipher
+
+extracted/cipherspice_f6BEf690A6:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+00000000000011b9 <spice_cipher>:
+    11b9:	55                   	push   rbp
+    11ba:	48 89 e5             	mov    rbp,rsp
+    11bd:	48 83 ec 08          	sub    rsp,0x8
+    11c1:	40 88 7d ff          	mov    BYTE PTR [rbp-0x1],dil
+    11c5:	0f b6 45 ff          	movzx  eax,BYTE PTR [rbp-0x1]
+    11c9:	83 f0 25             	xor    eax,0x25
+    11cc:	0f b6 c0             	movzx  eax,al
+    11cf:	be 01 00 00 00       	mov    esi,0x1
+    11d4:	89 c7                	mov    edi,eax
+    11d6:	e8 ae ff ff ff       	call   1189 <rotate_left>
+    11db:	c9                   	leave
+    11dc:	c3                   	ret
+
+Disassembly of section .fini:
+== rotate_left
+
+extracted/cipherspice_f6BEf690A6:     file format elf64-x86-64
+
+
+Disassembly of section .init:
+
+Disassembly of section .plt:
+
+Disassembly of section .plt.got:
+
+Disassembly of section .text:
+
+0000000000001189 <rotate_left>:
+    1189:	55                   	push   rbp
+    118a:	48 89 e5             	mov    rbp,rsp
+    118d:	40 88 7d ff          	mov    BYTE PTR [rbp-0x1],dil
+    1191:	89 75 f8             	mov    DWORD PTR [rbp-0x8],esi
+    1194:	0f b6 55 ff          	movzx  edx,BYTE PTR [rbp-0x1]
+    1198:	8b 45 f8             	mov    eax,DWORD PTR [rbp-0x8]
+    119b:	89 c1                	mov    ecx,eax
+    119d:	d3 e2                	shl    edx,cl
+    119f:	89 d0                	mov    eax,edx
+    11a1:	89 c6                	mov    esi,eax
+    11a3:	0f b6 55 ff          	movzx  edx,BYTE PTR [rbp-0x1]
+    11a7:	b8 08 00 00 00       	mov    eax,0x8
+    11ac:	2b 45 f8             	sub    eax,DWORD PTR [rbp-0x8]
+    11af:	89 c1                	mov    ecx,eax
+    11b1:	d3 ea                	shr    edx,cl
+    11b3:	89 d0                	mov    eax,edx
+    11b5:	09 f0                	or     eax,esi
+    11b7:	5d                   	pop    rbp
+    11b8:	c3                   	ret
+
+Disassembly of section .fini:

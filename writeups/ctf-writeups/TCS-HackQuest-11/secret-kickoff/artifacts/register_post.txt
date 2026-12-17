@@ -1,0 +1,15 @@
+HTTP/1.1 302 FOUND
+Date: Sat, 05 Dec 2026 08:00:23 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 199
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Location: /login
+Vary: Cookie
+Set-Cookie: session=eyJfZmxhc2hlcyI6W3siIHQiOlsic3VjY2VzcyIsIkFjY291bnQgY3JlYXRlZC4gWW91IGNhbiBub3cgbG9nIGluLiJdfV19.axPElw.Y-PNOimV6HNtOh_pXut47JGQUTI; HttpOnly; Path=/; SameSite=Lax
+
+<!doctype html>
+<html lang=en>
+<title>Redirecting...</title>
+<h1>Redirecting...</h1>
+<p>You should be redirected automatically to the target URL: <a href="/login">/login</a>. If not, click the link.

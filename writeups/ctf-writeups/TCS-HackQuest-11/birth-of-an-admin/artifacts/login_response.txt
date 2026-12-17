@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:43:14 GMT
+Content-Type: application/json
+Content-Length: 193
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Set-Cookie: session_token=174b2ccf8b11772ba3219888bc857d3691b165ea3d9521e44c2fea6810c2ea69; Expires=Sat, 05 Dec 2026 06:43:14 GMT; Max-Age=3600; HttpOnly; Path=/; SameSite=Lax
+Link: </_discovery>; rel="service-desc"
+
+{"expiresIn":3600,"success":true,"token":"174b2ccf8b11772ba3219888bc857d3691b165ea3d9521e44c2fea6810c2ea69","user":{"displayName":"CTF Player","email":"ctfplayer@hq.com","id":2,"role":"user"}}

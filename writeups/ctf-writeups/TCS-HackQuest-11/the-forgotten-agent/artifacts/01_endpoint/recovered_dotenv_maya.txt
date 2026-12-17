@@ -1,0 +1,39 @@
+# AI Platform Developer Environment — DO NOT COMMIT
+# Last updated: 2024-03-01 by maya.chen
+
+# ── Core platform ──────────────────────────────────────────────────────────────
+AI_PLATFORM_ENV=development
+LOG_LEVEL=debug
+METRICS_ENABLED=true
+
+# ── Active gateway (v2 cluster) ────────────────────────────────────────────────
+GW_ENDPOINT=https://ai-gw.corp.internal/api/v2
+GW_TOKEN=gw-tok-v2-prod-3f8a2b91cc4d
+
+# ── Legacy gateway — DEPRECATED but kept for AG-03 compatibility ───────────────
+# TODO: migrate AG-03 off legacy by Q2 — ticket AI-1623
+LEGACY_GW_ENDPOINT=http://ai-gw-legacy.corp.internal:8080/api/v1
+LEGACY_GW_TOKEN=gw-tok-7a9f2c84d13e
+
+# ── Model registry ─────────────────────────────────────────────────────────────
+MODEL_REGISTRY_URL=https://registry.corp.internal
+MODEL_REGISTRY_TOKEN=reg-tok-d2e4f6a8b0c2e4f6a8b0c2e4f6a8b0c2
+
+# ── Database ───────────────────────────────────────────────────────────────────
+DB_HOST=postgres.corp.internal
+DB_PORT=5432
+DB_NAME=ai_platform_dev
+DB_USER=maya_dev
+DB_PASSWORD=Xk9@mPq2#vBnLw
+
+# ── Vault (dev) ────────────────────────────────────────────────────────────────
+VAULT_ADDR=https://vault.corp.internal
+VAULT_TOKEN=s.devtoken.REDACTED_USE_IAM_IN_PROD
+
+# ── Agent orchestrator ─────────────────────────────────────────────────────────
+ORCHESTRATOR_ENDPOINT=https://orch.corp.internal
+ORCHESTRATOR_API_KEY=orch-key-a4b7c1d9e2f5a4b7c1d9e2f5a4b7
+
+# ── Misc ───────────────────────────────────────────────────────────────────────
+SLACK_WEBHOOK=https://hooks.slack.com/services/T04XXXXX/B04XXXXX/REDACTED
+PAGERDUTY_KEY=u+ic3REDACTED

@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:43:14 GMT
+Content-Type: application/json
+Content-Length: 665
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Link: </_discovery>; rel="service-desc"
+
+{"authentication":{"obtain":"POST /api/auth/login with { \"email\": \"...\", \"password\": \"...\" }","type":"Bearer token","usage":"Include \"Authorization: Bearer <token>\" header"},"endpoints":{"GET /api/auth/verify":"Verify your session token","GET /api/docs":"This documentation","GET /api/v1/me":"Your profile (auth required)","GET /api/v1/services":"List services (auth required)","GET /api/v1/status":"Platform status","POST /api/auth/login":"Authenticate with email and password","POST /api/auth/logout":"End your session"},"note":"Additional internal APIs are documented in the service discovery document.","title":"Halvane Public API","version":"3.2.1"}

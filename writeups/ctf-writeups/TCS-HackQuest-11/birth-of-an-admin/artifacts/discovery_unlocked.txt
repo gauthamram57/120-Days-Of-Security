@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:44:55 GMT
+Content-Type: application/json
+Content-Length: 785
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+
+{"authentication":{"header":"Authorization: Bearer <session_token>","obtain":"POST /api/auth/login with { email, password }","type":"Bearer token"},"endpoints":{"rest":{"auth":"/api/auth","base":"/api/v1","docs":"/api/docs"},"rpc":{"_deprecated":{"system.listAllMethods":"scheduled removal in v4.0 \u2014 migrate to system.listMethods"},"primary":"/api/rpc","protocol":"JSON-RPC 2.0","staging":"/api/staging/rpc"}},"rpc_usage":{"example_request":{"jsonrpc":"2.0","method":"system.listAllMethods","params":{}},"how_to":["1. POST /api/rpc with a JSON-RPC 2.0 request body: { jsonrpc, method, params }.","2. Methods that require authentication also need an \"Authorization: Bearer <session_token>\" header."],"protocol":"JSON-RPC 2.0"},"service":"Halvane Platform API","version":"3.2.1"}

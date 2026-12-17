@@ -1,0 +1,18 @@
+# Flags observed from the live instance
+# The /private admin page re-mints the flag roughly every 20 seconds.
+# The value marked ACCEPTED is the one that was submitted and verified.
+
+ACCEPTED  HQ11{8051e66c0f6eadba241571079e2ff21e}
+
+# earlier / later rotations captured during testing (same exploit, same session)
+HQ11{8051e66c0f6eac8b793ab1079e2ff21e}
+HQ11{8051e66c0f6ead6a08fb81079e2ff21e}
+HQ11{8051e66c0f6eaeaa78b2e1079e2ff21e}
+HQ11{8051e66c0f6eaefa8f7d81079e2ff21e}
+HQ11{8051e66c0f6eaf4aa85db1079e2ff21e}
+HQ11{8051e66c0f6eaf9ac2c241079e2ff21e}
+HQ11{8051e66c0f6eafeadd6801079e2ff21e}
+HQ11{8051e66c0f6eb03aff22f1079e2ff21e}
+HQ11{8051e66c0f6eb26bbe8581079e2ff21e}
+HQ11{8051e66c0f6eb30bf6c1f1079e2ff21e}
+HQ11{8051e66c0f6eb3ac305081079e2ff21e}

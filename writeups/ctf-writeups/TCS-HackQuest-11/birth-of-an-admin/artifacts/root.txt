@@ -1,0 +1,46 @@
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 05:43:00 GMT
+Content-Type: text/html; charset=utf-8
+Content-Length: 927
+Connection: keep-alive
+Server: Werkzeug/3.1.9 Python/3.12.16
+Content-Disposition: inline; filename=index.html
+Last-Modified: Sun, 29 Nov 2026 18:22:52 GMT
+Cache-Control: no-store
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birth of an Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/css/game.css">
+</head>
+<body>
+
+  <!-- ===== HUD ===== -->
+  <header class="hud">
+    <div class="brand">
+      <div class="shield">🛡️</div>
+      <div class="title">Birth of an <span class="pp">Admin</span></div>
+    </div>
+    <div class="hud-right"></div>
+  </header>
+
+  <!-- ===== CENTER STAGE ===== -->
+  <main class="stage">
+    <div class="wrap">
+
+      <div id="login-view">
+        <button id="guest-login-btn" class="start">▶  Login as guest</button>
+        <div id="login-error" class="err"></div>
+      </div>
+
+    </div>
+  </main>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

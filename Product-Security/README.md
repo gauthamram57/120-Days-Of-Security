@@ -19,11 +19,11 @@ This section covers hands-on offensive and defensive application security, vulne
   - Reconnaissance playbooks (subdomain enumeration with `subfinder`, `amass`, `httpx`).
   - 5-step vulnerability discovery and triage framework.
 
-- **[`PortSwigger-Labs/`](./PortSwigger-Labs/)**
+- **[PortSwigger Writeups](../writeups/portswigger-writeups/)**
   - Web Security Academy walkthroughs, vulnerability deep dives, and automation scripts.
   - SQL Injection, Authentication Bypasses, Cross-Site Scripting (XSS), CSRF, and more.
 
-- **[`HTB-Writeups/`](./HTB-Writeups/)**
+- **[Hack The Box Writeups](../writeups/hack-the-box-writeups/)**
   - Detailed machine writeups and penetration testing guides.
   - Vulnerability chaining from initial access to root / privilege escalation.
 

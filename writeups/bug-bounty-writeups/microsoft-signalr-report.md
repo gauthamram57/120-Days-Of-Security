@@ -3,7 +3,7 @@
 **Program:** Microsoft .NET / ASP.NET Core SignalR  
 **Platform:** MSRC  
 **Class:** Security Feature Bypass / Elevation of Privilege (CWE-863)  
-**Status:** Submitted — awaiting triage  
+**Status:** In process (MSRC)  
 **Severity claimed:** High (CVSS 8.1)
 
 ## Summary

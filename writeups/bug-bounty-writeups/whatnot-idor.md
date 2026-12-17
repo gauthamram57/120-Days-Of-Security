@@ -4,7 +4,7 @@
 **Platform:** HackerOne  
 **Class:** IDOR / Broken Object-Level Authorization  
 **Severity:** Medium  
-**Status:** Submitted — new/open (private)
+**Status:** Duplicate
 
 ## Summary
 

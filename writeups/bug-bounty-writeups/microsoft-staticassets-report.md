@@ -3,7 +3,7 @@
 **Program:** Microsoft .NET / ASP.NET Core StaticAssets  
 **Platform:** MSRC  
 **Class:** Security Feature Bypass / Unauthenticated Static Asset Read (CWE-863)  
-**Status:** Submitted — awaiting triage (post-submission correction posted)  
+**Status:** In process (MSRC)  
 **Severity claimed:** High (CVSS 7.5)
 
 ## Summary

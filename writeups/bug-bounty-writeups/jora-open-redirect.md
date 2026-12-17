@@ -3,7 +3,7 @@
 **Program:** Jora  
 **Platform:** Bugcrowd  
 **Class:** Open Redirect → Trusted-Domain File Delivery  
-**Status:** Submitted — awaiting PoC follow-up  
+**Status:** Duplicate  
 **Severity:** P4 suggested (severity escalation requested)
 
 ## Summary

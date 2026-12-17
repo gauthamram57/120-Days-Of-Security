@@ -2,7 +2,7 @@
 
 **Program:** Acko  
 **Class:** Sensitive Data Exposure / Broken Access Control  
-**Status:** Reported — details redacted
+**Status:** Duplicate (internal duplicate)
 
 ## Summary
 

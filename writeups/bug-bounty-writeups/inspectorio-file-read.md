@@ -4,7 +4,7 @@
 **Platform:** HackerOne  
 **Class:** Arbitrary File Read / Cross-Tenant Object Signing (CWE-862)  
 **Severity:** Medium  
-**Status:** Submitted — new/open (private)
+**Status:** Duplicate
 
 ## Summary
 

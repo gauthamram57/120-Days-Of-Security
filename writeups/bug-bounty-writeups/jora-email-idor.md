@@ -3,7 +3,7 @@
 **Program:** Jora  
 **Platform:** Bugcrowd  
 **Class:** Broken Access Control / IDOR (capability token)  
-**Status:** Bugcrowd draft — blocked pending review
+**Status:** Duplicate
 
 ## Summary
 

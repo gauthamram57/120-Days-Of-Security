@@ -3,7 +3,7 @@
 **Program:** AS Watson (Superdrug / Savers)  
 **Platform:** Intigriti  
 **Class:** Broken Access Control / Unauthenticated Configuration Disclosure  
-**Status:** Validated — redacted writeup
+**Status:** Submitted — Duplicate
 
 ## Summary
 
